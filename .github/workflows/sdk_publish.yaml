@@ -34,7 +34,7 @@ jobs:
       - uses: speakeasy-api/sdk-generation-action/publish-nuget@v15
         with:
           csharp-directory: ${{ needs.publish.outputs.csharp_directory }}
-          dotnet-version: 8.x
+          dotnet-version: 10.x
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
           nuget-username: ${{ secrets.NUGET_USERNAME }}
           speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
