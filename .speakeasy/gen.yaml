@@ -32,7 +32,7 @@ generation:
     generateNewTests: true
     skipResponseBodyAssertions: false
 csharp:
-  version: 0.0.0-dev.35
+  version: 0.0.0-dev.36
   additionalDependencies: []
   author: Speakeasy
   baseErrorName: MoovException
@@ -44,6 +44,8 @@ csharp:
   enableCancellationToken: true
   enableFormatting: false
   enableSourceLink: true
+  fixFlags:
+    spreadAdditionalProperties: false
   flattenGlobalSecurity: true
   flatteningOrder: parameters-first
   forwardCompatibleEnumsByDefault: false

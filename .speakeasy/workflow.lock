@@ -1,4 +1,4 @@
-speakeasyVersion: 1.811.0
+speakeasyVersion: 1.813.1
 sources:
     dev:
         sourceNamespace: api-dev
@@ -20,7 +20,7 @@ targets:
         sourceRevisionDigest: sha256:1bae81bbf3ec3cb97ab5349188c7a135c2341442fb679ab7684b771d94c3f2ff
         sourceBlobDigest: sha256:deaa1084fce7f033d25387384770af948b6a7dd47db1bfa8b460e07c76fe91cf
         codeSamplesNamespace: dev-csharp-code-samples
-        codeSamplesRevisionDigest: sha256:92cfe37c95a66463d57e400e26df3369298bfade8c09ce43144d942903665657
+        codeSamplesRevisionDigest: sha256:0328ddbe20c78ba09fcbee7449f32b332c7ff3b6025f74ae7e8edb672824522e
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
@@ -36,7 +36,8 @@ workflow:
             source: dev
             publish:
                 nuget:
-                    apiKey: $nuget_api_key
+                    username: $nuget_username
+                    useTrustedPublishing: true
             codeSamples:
                 registry:
                     location: registry.speakeasyapi.dev/moov/moov/dev-csharp-code-samples
