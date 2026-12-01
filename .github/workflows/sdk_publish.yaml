@@ -14,6 +14,7 @@ permissions:
   workflow_dispatch: {}
 jobs:
   publish:
+    if: github.event_name == 'push'
     uses: speakeasy-api/sdk-generation-action/.github/workflows/sdk-publish.yaml@v15
     with:
       target: latest
@@ -24,7 +25,7 @@ jobs:
   publish-nuget:
     needs:
       - publish
-    if: ${{ needs.publish.outputs.csharp_regenerated == 'true' && needs.publish.outputs.publish_csharp == 'true' && needs.publish.outputs.use_nuget_trusted_publishing == 'true' }}
+    if: ${{ github.event_name == 'push' && needs.publish.outputs.csharp_regenerated == 'true' && needs.publish.outputs.publish_csharp == 'true' && needs.publish.outputs.use_nuget_trusted_publishing == 'true' }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -38,3 +39,26 @@ jobs:
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
           nuget-username: ${{ secrets.NUGET_USERNAME }}
           speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
+  backfill-dev36:
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: v0.0.0-dev.36
+          path: sdk
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.404
+      - run: dotnet pack sdk/Moov.Sdk.sln -c Release -o artifacts
+      - uses: NuGet/login@8d196754b4036150537f80ac539e15c2f1028841 # v1.2.0
+        id: nuget
+        with:
+          user: ${{ secrets.NUGET_USERNAME }}
+      - run: dotnet nuget push artifacts/Moov.Sdk.0.0.0-dev.36.nupkg --api-key "$NUGET_API_KEY" --source https://api.nuget.org/v3/index.json
+        env:
+          NUGET_API_KEY: ${{ steps.nuget.outputs.NUGET_API_KEY }}
