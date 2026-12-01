@@ -20,7 +20,7 @@ targets:
         sourceRevisionDigest: sha256:1bae81bbf3ec3cb97ab5349188c7a135c2341442fb679ab7684b771d94c3f2ff
         sourceBlobDigest: sha256:deaa1084fce7f033d25387384770af948b6a7dd47db1bfa8b460e07c76fe91cf
         codeSamplesNamespace: dev-csharp-code-samples
-        codeSamplesRevisionDigest: sha256:0328ddbe20c78ba09fcbee7449f32b332c7ff3b6025f74ae7e8edb672824522e
+        codeSamplesRevisionDigest: sha256:e6d19029d792fe19d349339e2e1eea0527e49d9f1aa2918110b49c912e3fc053
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest
