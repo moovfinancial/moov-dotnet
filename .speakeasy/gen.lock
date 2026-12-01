@@ -5,15 +5,15 @@ management:
   docVersion: dev
   speakeasyVersion: 1.813.1
   generationVersion: 2.969.4
-  releaseVersion: 0.0.0-dev.36
-  configChecksum: d986be09693a2b9ffb2368537fec1561
+  releaseVersion: 0.0.0-dev.37
+  configChecksum: e424e3c023a6fd293809d10886cd947d
   repoURL: https://github.com/moovfinancial/moov-dotnet.git
   installationURL: https://github.com/moovfinancial/moov-dotnet
   published: true
 persistentEdits:
-  generation_id: 821a250e-9765-4ffc-8784-888a3803af89
-  pristine_commit_hash: 4f5a77cc448ad709258d872892380f9d8d4db06f
-  pristine_tree_hash: 290631fd35dfbf8e46630db66fc49358fd5ced5d
+  generation_id: 49ee6155-32b1-4ed8-b620-87a903a013c3
+  pristine_commit_hash: b117cdefece8b760ef77865d5d0e351de79c81e4
+  pristine_tree_hash: baa4fc7bc9973389018f7bb286d601828decc637
 features:
   csharp:
     additionalDependencies: 0.1.0
@@ -5490,10 +5490,6 @@ trackedFiles:
     id: e21b32d786a4
     last_write_checksum: sha1:70c1f1a230aa295a302059544eb2c6c21614e513
     pristine_git_object: cbf58b8667468dfd94aec491ad40517b79acf127
-  global.json:
-    id: 908e72401bf4
-    last_write_checksum: sha1:3161b880f51cd74e7d1dea069b541d8bf4736dc9
-    pristine_git_object: ef3195af86a7d6ef1e34296c380fd52d85b696fd
   src/Moov/Sdk/AccountTerminalApplications.cs:
     id: 91158321329d
     last_write_checksum: sha1:da779e8f6618265c353be0d15363f838d974864b
@@ -10884,8 +10880,8 @@ trackedFiles:
     pristine_git_object: 2ee113cddb5fcb8658f71ca35e30bf56f0e15390
   src/Moov/Sdk/Moov.Sdk.csproj:
     id: d9da7dada37b
-    last_write_checksum: sha1:afdb71fdf9928760fcadc5bf5d9fe14ca7cf5403
-    pristine_git_object: adb3c13c9bb3e68e0b8aa2e1d2e932406a2ff626
+    last_write_checksum: sha1:ff63087e8f3abb6670415eea7c1b9562ec7b5993
+    pristine_git_object: 80225fae8fc03a5f9e90333209cfd4cb720d9b67
   src/Moov/Sdk/MoovClient.cs:
     id: 574b79697f7c
     last_write_checksum: sha1:dd5184a976e1ab86ea5718d4e5a3c2bf18172416
@@ -10924,8 +10920,8 @@ trackedFiles:
     pristine_git_object: d632de4b7455b7786fb6015643b1feef97ad12c3
   src/Moov/Sdk/SDKConfig.cs:
     id: 9f34dfa7c5b8
-    last_write_checksum: sha1:4a91147aea384eb3fbe83549ea2b71467639decc
-    pristine_git_object: b4ee170f1ba97023e7db56fc6c4012f07c977e4d
+    last_write_checksum: sha1:39399d7c5cbed838b66e28ea452b6450f0064329
+    pristine_git_object: 46fa07e2e9fb64193758be448b2f053c97765119
   src/Moov/Sdk/Scheduling.cs:
     id: ceb49d958cf6
     last_write_checksum: sha1:479eaa684fbf6c50600545302ea160160558c4f3
@@ -10968,8 +10964,8 @@ trackedFiles:
     pristine_git_object: 448281c7e392343bea6233496f56fe8d72a9ee5b
   src/Moov/Sdk/Utils/Constants.cs:
     id: fe23a4eff400
-    last_write_checksum: sha1:17639969f0d87417e8a6b9c22711b0a48688f560
-    pristine_git_object: 173b62be68203d73c7505e27c90cc3f4a4f5178a
+    last_write_checksum: sha1:916c0eabc2a3875af3d4ae9fa8d917d512b6a375
+    pristine_git_object: 4c690c01a73cc322479d9dce4145b09746409b1a
   src/Moov/Sdk/Utils/DecimalStrConverter.cs:
     id: 1c6ca7ce02fc
     last_write_checksum: sha1:db9a561e0b0d8ed80394917d5a9a0e3eb317629c
