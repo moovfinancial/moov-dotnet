@@ -55,15 +55,16 @@ jobs:
           set -euo pipefail
 
           matches=$(gh api --method GET "repos/$GH_REPO/pulls" \
-            -f state=open -f base="$BASE_BRANCH" -F per_page=100 --paginate --slurp |
+            -f state=all -f base="$BASE_BRANCH" -F per_page=100 --paginate --slurp |
             jq --arg repo "$GH_REPO" --arg base "$BASE_BRANCH" --arg run_url "$RUN_URL" \
               '[.[][] | select(
+                (.state == "open" or .merged_at != null) and
                 .base.ref == $base and
                 .head.repo.full_name == $repo and
                 (.head.ref | startswith("speakeasy-sdk-regen-")) and
                 .user.login == "github-actions[bot]" and
                 ((.body // "") | contains("](" + $run_url + ")"))
-              ) | {number, sha: .head.sha}]')
+              ) | {number, sha: .head.sha, merged_at}]')
           count=$(jq 'length' <<< "$matches")
           if [ "$count" -eq 0 ]; then
             echo "No generated PR found for this run."
@@ -75,6 +76,10 @@ jobs:
           fi
 
           number=$(jq -r '.[0].number' <<< "$matches")
+          if [ "$(jq -r '.[0].merged_at // empty' <<< "$matches")" != "" ]; then
+            echo "PR #$number is already merged. Check Publish runs on $BASE_BRANCH before dispatching sdk_publish.yaml manually." >&2
+            exit 1
+          fi
           sha=$(jq -r '.[0].sha' <<< "$matches")
           gh pr merge "$number" --squash --match-head-commit "$sha"
           state=$(gh pr view "$number" --json state --jq '.state')
