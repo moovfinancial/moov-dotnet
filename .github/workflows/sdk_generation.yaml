@@ -35,3 +35,51 @@ jobs:
       nuget_username: ${{ secrets.NUGET_USERNAME }}
       slack_webhook_url: ${{ secrets.SLACK_WEBHOOK }}
       speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
+
+  merge-generated-pr:
+    needs: generate
+    if: ${{ github.repository == 'moovfinancial/moov-dotnet' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      actions: write
+    steps:
+      - name: Merge generated PR and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          BASE_BRANCH: ${{ github.ref_name }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+
+          matches=$(gh api --method GET "repos/$GH_REPO/pulls" \
+            -f state=open -f base="$BASE_BRANCH" -F per_page=100 --paginate --slurp |
+            jq --arg repo "$GH_REPO" --arg base "$BASE_BRANCH" --arg run_url "$RUN_URL" \
+              '[.[][] | select(
+                .base.ref == $base and
+                .head.repo.full_name == $repo and
+                (.head.ref | startswith("speakeasy-sdk-regen-")) and
+                .user.login == "github-actions[bot]" and
+                ((.body // "") | contains("](" + $run_url + ")"))
+              ) | {number, sha: .head.sha}]')
+          count=$(jq 'length' <<< "$matches")
+          if [ "$count" -eq 0 ]; then
+            echo "No generated PR found for this run."
+            exit 0
+          fi
+          if [ "$count" -ne 1 ]; then
+            echo "Found $count generated PRs for this run." >&2
+            exit 1
+          fi
+
+          number=$(jq -r '.[0].number' <<< "$matches")
+          sha=$(jq -r '.[0].sha' <<< "$matches")
+          gh pr merge "$number" --squash --match-head-commit "$sha"
+          state=$(gh pr view "$number" --json state --jq '.state')
+          if [ "$state" != "MERGED" ]; then
+            echo "PR #$number was not merged; publishing will not start." >&2
+            exit 1
+          fi
+          gh workflow run sdk_publish.yaml --ref "$BASE_BRANCH"
