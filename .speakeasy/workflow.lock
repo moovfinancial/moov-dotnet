@@ -29,7 +29,8 @@ workflow:
             source: latest
             publish:
                 nuget:
-                    apiKey: $nuget_api_key
+                    username: $nuget_username
+                    useTrustedPublishing: true
             codeSamples:
                 registry:
                     location: registry.speakeasyapi.dev/moov/moov/v2025.01.00-csharp-code-samples
