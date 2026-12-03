@@ -88,3 +88,15 @@ jobs:
             exit 1
           fi
           gh workflow run sdk_publish.yaml --ref "$BASE_BRANCH"
+      - name: Notify Slack on merge or publish dispatch failure
+        if: ${{ failure() && env.SLACK_WEBHOOK_URL != '' }}
+        uses: ravsamhq/notify-slack-action@be814b201e233b2dc673608aa46e5447c8ab13f2 # v2
+        with:
+          status: ${{ job.status }}
+          token: ${{ secrets.GITHUB_TOKEN }}
+          notify_when: "failure"
+          notification_title: "Generated SDK PR merge or publish dispatch failed"
+          message_format: "*{workflow}* {status_message} in <{repo_url}|{repo}>"
+          footer: "Linked Repo <{repo_url}|{repo}> | <{run_url}|View Run>"
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK }}
