@@ -20,6 +20,7 @@ jobs:
     secrets:
       github_access_token: ${{ secrets.GITHUB_TOKEN }}
       nuget_username: ${{ secrets.NUGET_USERNAME }}
+      slack_webhook_url: ${{ secrets.SLACK_WEBHOOK }}
       speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
   publish-nuget:
     needs:
@@ -37,4 +38,5 @@ jobs:
           dotnet-version: 10.x
           github_access_token: ${{ secrets.GITHUB_TOKEN }}
           nuget-username: ${{ secrets.NUGET_USERNAME }}
+          slack_webhook_url: ${{ secrets.SLACK_WEBHOOK }}
           speakeasy_api_key: ${{ secrets.SPEAKEASY_API_KEY }}
