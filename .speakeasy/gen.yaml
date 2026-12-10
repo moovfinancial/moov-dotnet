@@ -44,6 +44,8 @@ csharp:
   enableCancellationToken: true
   enableFormatting: false
   enableSourceLink: true
+  fixFlags:
+    spreadAdditionalProperties: false
   flattenGlobalSecurity: true
   flatteningOrder: parameters-first
   forwardCompatibleEnumsByDefault: false

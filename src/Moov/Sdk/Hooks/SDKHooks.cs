@@ -184,6 +184,7 @@ namespace Moov.Sdk.Hooks
 
             if (responseAndError.Item2 != null)
             {
+                System.Runtime.ExceptionServices.ExceptionDispatchInfo.Capture(responseAndError.Item2).Throw();
                 throw responseAndError.Item2;
             }
 
