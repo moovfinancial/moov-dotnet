@@ -9,7 +9,6 @@
 #nullable enable
 namespace Moov.Sdk.Models.Components
 {
-    using Moov.Sdk.Models.Components;
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
@@ -28,12 +27,7 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("paymentMethodID")]
         public string? PaymentMethodID { get; set; }
 
-        /// <summary>
-        /// A single-use payment token to use as the transfer's source.<br/>
-        /// <br/>
-        /// The payment is authorized when the transfer is created.
-        /// </summary>
         [JsonProperty("paymentToken")]
-        public CreateTransferPaymentToken? PaymentToken { get; set; }
+        public string? PaymentToken { get; set; }
     }
 }

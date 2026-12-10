@@ -331,7 +331,7 @@ namespace Moov.Sdk.Hooks.ClientCredentials
 
             var token = cancellationToken ?? CancellationToken.None;
             var response = await Client.SendAsync(request, token);
-            var responseBody = await response.Content.ReadAsStringAsync();
+            var responseBody = await response.Content.ReadAsStringAsync(token);
 
             if (!response.IsSuccessStatusCode)
             {
