@@ -3,22 +3,22 @@ id: 2c47497b-2580-4320-930c-bd1e7d5a83cb
 management:
   docChecksum: a439d56b39e53c1537fb79b444457bac
   docVersion: v2026.10.00
-  speakeasyVersion: 1.811.0
-  generationVersion: 2.968.1
-  releaseVersion: 26.10.0-dev.11
-  configChecksum: 1d3987b2809cfb1a478bf2a3e4514109
+  speakeasyVersion: 1.814.2
+  generationVersion: 2.970.2
+  releaseVersion: 26.10.0
+  configChecksum: 7dea63043ff4a317779aefd5d66946ca
   repoURL: https://github.com/moovfinancial/moov-dotnet.git
   installationURL: https://github.com/moovfinancial/moov-dotnet
   published: true
 persistentEdits:
-  generation_id: 5a5f3d87-8e32-4e4e-922f-3126e18b5fa9
-  pristine_commit_hash: 7235a0ecdc2a62839c8fc2b358399c774da174af
-  pristine_tree_hash: 2b2e0fb3d61bf94eed1135e7b7bb9a9a98902b7d
+  generation_id: 44c7c956-7a54-46ab-a8a9-c6923ffb2276
+  pristine_commit_hash: 3350cbc80519c3ee18cb6bc460ec57d0dcb45f5f
+  pristine_tree_hash: f792306c07dedc3cff15b9a1c075fa584b25b924
 features:
   csharp:
     additionalDependencies: 0.1.0
     constsAndDefaults: 0.0.3
-    core: 3.15.31
+    core: 3.15.34
     decimal: 0.1.0
     deprecations: 2.81.2
     errorUnions: 0.1.1
@@ -35,7 +35,7 @@ features:
     nullables: 0.1.1
     oauth2ClientCredentials: 1.1.5
     responseFormat: 0.0.4
-    sdkHooks: 0.3.0
+    sdkHooks: 0.3.1
     unions: 1.2.5
 trackedFiles:
   .gitattributes:
@@ -5410,90 +5410,86 @@ trackedFiles:
     id: e21b32d786a4
     last_write_checksum: sha1:70c1f1a230aa295a302059544eb2c6c21614e513
     pristine_git_object: cbf58b8667468dfd94aec491ad40517b79acf127
-  global.json:
-    id: 908e72401bf4
-    last_write_checksum: sha1:3161b880f51cd74e7d1dea069b541d8bf4736dc9
-    pristine_git_object: ef3195af86a7d6ef1e34296c380fd52d85b696fd
   src/Moov/Sdk/AccountTerminalApplications.cs:
     id: 91158321329d
-    last_write_checksum: sha1:da779e8f6618265c353be0d15363f838d974864b
-    pristine_git_object: 28bff2e19b1fc17b4e1f2ef0b604876c26a27238
+    last_write_checksum: sha1:88e28f7ba528213928c9a2f26d08b29ae2d4d9c3
+    pristine_git_object: 4f3597bcffc9882b86194267c547d9cbfb622105
   src/Moov/Sdk/Accounts.cs:
     id: e983b97ece1b
-    last_write_checksum: sha1:8bc88a46eb19f4b8713c207aa10cab639b6536b2
-    pristine_git_object: 20ad1cef762f7f5070083a4783558319694362f1
+    last_write_checksum: sha1:51c1beaa9fbfccb04ca621b9a316e8e686cdd1d6
+    pristine_git_object: 7d882fe54f9b7d4e6f0600386c853715e303b911
   src/Moov/Sdk/Adjustments.cs:
     id: 61bfc2995ade
-    last_write_checksum: sha1:424575303e95e3696a909f3ceda5c84bade6a0e2
-    pristine_git_object: e1c74367207568c7a65843bf5de53aa9a137eb63
+    last_write_checksum: sha1:20895644cdd653b71fe9b2b8c675d05705d076e5
+    pristine_git_object: 65f30e063c27c10d750d2bb2bc94c290e2f7cc27
   src/Moov/Sdk/ApplePay.cs:
     id: 9fe79edb7d98
-    last_write_checksum: sha1:cf707e292f3713c61ed2c7aef3b72d5cb5f34bcf
-    pristine_git_object: 76fd2ac0a8150eab0133ee4a9d26db0b90a05d1c
+    last_write_checksum: sha1:56223ec5423782edd5371f9559137f4f2717b38d
+    pristine_git_object: 5b731313777c96790f8505ab0f4a16bad87a4141
   src/Moov/Sdk/Authentication.cs:
     id: 7b18c561fb43
-    last_write_checksum: sha1:bcb37f8d1f136890d5cee236c78fffd740e2eca2
-    pristine_git_object: 09b32088e7959c3b8ce2c555f1604f638b73bc98
+    last_write_checksum: sha1:2def78c310daad00c362d51129f3caf821ed327b
+    pristine_git_object: 0e0a3e103680610f55b24484885315622f0d777f
   src/Moov/Sdk/Avatars.cs:
     id: df15d7ea9dd9
-    last_write_checksum: sha1:32d2c3fc6402ccd82b45b70b019cabe30efbc5ca
-    pristine_git_object: fbae5fcf6784f6f3e2cdec293275bef3a47c9e67
+    last_write_checksum: sha1:f28878b67572c05821a29752f727b36efbddb1c5
+    pristine_git_object: fbaf623eb9b4c7ffad23fd113c2511890cb90e9b
   src/Moov/Sdk/BankAccounts.cs:
     id: 953421d637d2
-    last_write_checksum: sha1:d90c2baf70bf6641efd0c6018dfec9e59442f430
-    pristine_git_object: 87c7b2b33a02f784e5bb608d5978231012f41886
+    last_write_checksum: sha1:e41440ffb5f553c9b1bac747d7519a9a9daa7fed
+    pristine_git_object: c92a5963c8d25da7480fe218a9df209476d3800a
   src/Moov/Sdk/Branding.cs:
     id: 353bd7eaa735
-    last_write_checksum: sha1:a9204a8b75a8e2e91cf23c4439b118b91931082b
-    pristine_git_object: ea2b017431e33b317dfd86f34084e050318bd8f2
+    last_write_checksum: sha1:eebccb3913945bd452dee8c9a6d5460cca1b086b
+    pristine_git_object: b6ce0b09d134336b3e982296cbe42c790bdcb191
   src/Moov/Sdk/Capabilities.cs:
     id: 718f41506cbe
-    last_write_checksum: sha1:41525ee6e4d88e308edb32607a1ac01e40c3c3e3
-    pristine_git_object: d106092379e1b236dc9cd32fc89de79fb78867b0
+    last_write_checksum: sha1:c5238cf814d7c92637edda4e7c9569f571e9faac
+    pristine_git_object: 774f07898a583b49eadfeedaf6cd3057dbca5805
   src/Moov/Sdk/CardIssuing.cs:
     id: 8f9d808123a0
-    last_write_checksum: sha1:70fd43d8fc1c7b9a8b4d32f31a1841f2cbf52d59
-    pristine_git_object: 897ab1839f86e3d564d800ce316a723c9be7ffed
+    last_write_checksum: sha1:21354f079b0d6880f3d754c3ecbff1ab37517915
+    pristine_git_object: 4373ce10960c318f6a8bd9fc9d5e2cc33f58a2b7
   src/Moov/Sdk/Cards.cs:
     id: 6e02f54d36fc
-    last_write_checksum: sha1:7dc54e36ebd28a55804a6e14ef951bcb430553e2
-    pristine_git_object: 7c5c86b495c17eda06b28246ce249680256341a7
+    last_write_checksum: sha1:59d06465c5df61824d925e1ae9043e6a23f4c2f4
+    pristine_git_object: 76143317d99f4f3cc767399e002ee32d2186d6ac
   src/Moov/Sdk/DepositView.cs:
     id: e74db5a45c5a
-    last_write_checksum: sha1:19a3c896b17f9367c126947d5217943d287cad4d
-    pristine_git_object: bfa94cc98f5ae35ad0dbf22ae23a0b7cb1237ea6
+    last_write_checksum: sha1:9dccaa6a4f136789c4d742cded5284a211b87954
+    pristine_git_object: f3301ccc53e42032323ec4de6d67409f267b0ad4
   src/Moov/Sdk/Disputes.cs:
     id: 1a733cfa4613
-    last_write_checksum: sha1:609f72a33893b54e80b68ccc3386d1cedd6b80de
-    pristine_git_object: ce24f53b4225715e5dde150e59634bcd85ed62ad
+    last_write_checksum: sha1:72f69d3c570adde025ed87e7a09944aa93b27fc2
+    pristine_git_object: d1b4ec57d4683d8dc4f1d341768dfb6ff39e6fca
   src/Moov/Sdk/EndToEndEncryption.cs:
     id: edd27eeae1d9
-    last_write_checksum: sha1:9046a0718ffae0960c81cf28fd757d2b49fe8372
-    pristine_git_object: e2274d98aa1d569ca2cc43a658fc9372f91373eb
+    last_write_checksum: sha1:5ece6032228684f7942a0c3f4ef35669f4bdd195
+    pristine_git_object: d1d16a3d1196886de280e4d65cb8e880a95febbc
   src/Moov/Sdk/EnrichedAddress.cs:
     id: fa8f1148f5ab
-    last_write_checksum: sha1:d269bdc4e4c41cbf9edd5afe834d264a602f64c4
-    pristine_git_object: c94500b6937caa761907d12b4e6119ba44bd7237
+    last_write_checksum: sha1:b947784d4b968dfd88803d08594180f947cf6799
+    pristine_git_object: f422f9e53c07d490b166575c7d74b6fe9d0ad63c
   src/Moov/Sdk/EnrichedProfile.cs:
     id: 9e472c688c1b
-    last_write_checksum: sha1:e179ef0cc1702b7a85a9d8e0846804687d0c549d
-    pristine_git_object: 45cb68fb93b7593a4b0c101c1ba34c760f246a20
+    last_write_checksum: sha1:d619d740a15bece5658828127d81ef36ff37ed01
+    pristine_git_object: 180e29f728a4fc0f7f04cbb6ed16dc18d8f7f1a4
   src/Moov/Sdk/FeePlans.cs:
     id: 57e1a62cb871
-    last_write_checksum: sha1:9c425b304034e92d861018ea45b7df940154b11f
-    pristine_git_object: 1c5138712ba65353a10a652bcc023bca1716c613
+    last_write_checksum: sha1:bd4cc57aa31bec09df807375884fd758a7cb37fc
+    pristine_git_object: 69c17c39bd487629d9dcb53a40707c1842a0cb3f
   src/Moov/Sdk/Files.cs:
     id: 53d7d7bdb9d2
-    last_write_checksum: sha1:0c62789c9c9bd34f2dd8d9e7508e92c3a886a4ab
-    pristine_git_object: edc6ddd7c1d51bff0fa8210a86f1ededadccc664
+    last_write_checksum: sha1:ff679e4bc56a61691223e4cb2a3bc22be9e67105
+    pristine_git_object: 5a8ecd38775d32dac3b9c99c3531c0012fc172ef
   src/Moov/Sdk/GooglePay.cs:
     id: bad44f586df1
-    last_write_checksum: sha1:fe12e31549f427491b5b58e7c78b0fc2a8b0a6a1
-    pristine_git_object: 584600f637553ddcb545514d6fc040141778bce8
+    last_write_checksum: sha1:1444f0bdda70f1ae58e020b1a6e742c8e2d9a022
+    pristine_git_object: bb45175f9f37dd7cf7cf07faa513da0cca75c309
   src/Moov/Sdk/Hooks/ClientCredentials/ClientCredentials.cs:
     id: 69fe62250399
-    last_write_checksum: sha1:b09ddd9b7177d5d1c05ff10e753fbff6ab28dc20
-    pristine_git_object: 1a462d85664c4edafd5794afaac3f361deb702ff
+    last_write_checksum: sha1:250c49837c9e8c692b9b4f0d3d8bb03a365829f9
+    pristine_git_object: 45dd00a16efc1990b4c0e3a25cc45679927374fc
   src/Moov/Sdk/Hooks/HookTypes.cs:
     id: bb2e894eb206
     last_write_checksum: sha1:bc75bb6c3c306de6b18e140f5051e6bc52c7e868
@@ -5504,28 +5500,28 @@ trackedFiles:
     pristine_git_object: 048b1e04e748b10c3be7db017a5dba3b5e293d4c
   src/Moov/Sdk/Hooks/SDKHooks.cs:
     id: e3c8f766deda
-    last_write_checksum: sha1:8d1aeeabc035f159ae44dd2defba65adee312128
-    pristine_git_object: 0d9c667826167c77da40d535ca5a960384ed6735
+    last_write_checksum: sha1:d3ac7ccb8893f45143d6171f8467a17d4781e613
+    pristine_git_object: c179e2d39c844b84869577089ee66655a68c64d9
   src/Moov/Sdk/Images.cs:
     id: 57a6a52d1848
-    last_write_checksum: sha1:4059892e9ec4ccb5e4a365d7d49eff3f48fa064a
-    pristine_git_object: beb2ee96d68b7888084edd0ebac9bf98a2c0fb4b
+    last_write_checksum: sha1:5439905392ba686bd3619a88ae48714ee00c5316
+    pristine_git_object: 2dbd14b5ad51100274d258f7cf86649851f2d848
   src/Moov/Sdk/Industries.cs:
     id: 217f34e98870
-    last_write_checksum: sha1:eac3a9a49350a88578a47a7d4772d1fd20dec203
-    pristine_git_object: 81d09f0537b5ddaf6574caf8b40fdb93b124a1a2
+    last_write_checksum: sha1:2fb54408919923965ffd2f5cbe43b58b444669a6
+    pristine_git_object: 6d1ea24defd3973924d7f81a393bc026607ab51e
   src/Moov/Sdk/Institutions.cs:
     id: cc8304f307c7
-    last_write_checksum: sha1:97daddb1304f19f73938f8684927805bb8bfab42
-    pristine_git_object: 127d58b55d2dde76a828bbd049c5f38ee62a0fd7
+    last_write_checksum: sha1:2c819bb5e1f17695ef0f0f3ceee421a88f43b9fd
+    pristine_git_object: 64267eef5a451b4a35912a634b8ae93936ad063b
   src/Moov/Sdk/Invoices.cs:
     id: 99d04f767b9b
-    last_write_checksum: sha1:e25cc8001650f61c17f515ed7daf8e9db807f088
-    pristine_git_object: 998306f1380d3e93fb2aff005d72d5dd13cfb6c8
+    last_write_checksum: sha1:23b78d291513706e6c8c8b0934089d7c4d0a1ddb
+    pristine_git_object: 60b93ba6df506501a09c8b3c6addd82c8a4f6405
   src/Moov/Sdk/IssuingTransactions.cs:
     id: 0f836d31872d
-    last_write_checksum: sha1:cb516d02ccb745db2e220ba8f4ad29d471c17096
-    pristine_git_object: 54cd2cfd2fe40fbc7e51b8d08bb41dbe1f461ef3
+    last_write_checksum: sha1:35a4bbce0376b6de4c9a4f5cde02490651bed2c2
+    pristine_git_object: efe696407ee9f8c7e38e880e5707f8f1a2567df1
   src/Moov/Sdk/Models/Components/ACHCreditOptions.cs:
     id: b7177ae475c5
     last_write_checksum: sha1:7cdd8d75447b279877966aab8e1094d5b26f74bc
@@ -10724,92 +10720,92 @@ trackedFiles:
     pristine_git_object: 2ee113cddb5fcb8658f71ca35e30bf56f0e15390
   src/Moov/Sdk/Moov.Sdk.csproj:
     id: d9da7dada37b
-    last_write_checksum: sha1:a3accf6159f4a32993fd3087869c45184997ee05
-    pristine_git_object: b7c9330885b69b070af223415be522514ec3be21
+    last_write_checksum: sha1:5b3bd095dcf0fdb162bc5cc20f660e1e69500e9f
+    pristine_git_object: 252e5f82a49c03ba48fae0c1a5d8929f9b44147f
   src/Moov/Sdk/MoovClient.cs:
     id: 574b79697f7c
     last_write_checksum: sha1:dd5184a976e1ab86ea5718d4e5a3c2bf18172416
     pristine_git_object: 75e5c703ad7bc359756158565bac492adca036ce
   src/Moov/Sdk/Onboarding.cs:
     id: ee8b02a5deca
-    last_write_checksum: sha1:456084420f1f7e598c223db28248d0a0e12f3a79
-    pristine_git_object: 882b19be8ade921080958da2fa7f5f722ebfcc3d
+    last_write_checksum: sha1:7c6b8b530936553988451bbf1f4ba195cdbdba8c
+    pristine_git_object: 14a544f680bb41901a7b59ab6ead9860f4c47f6d
   src/Moov/Sdk/PaymentLinks.cs:
     id: a412dadd1092
-    last_write_checksum: sha1:6c61b6e257a35f844b374e4175fe08a50994f479
-    pristine_git_object: 861ecc04eed3a41778de44794fee8552c5c36ac5
+    last_write_checksum: sha1:6877738baf2d6bab7ace3f819c875dc6dac9ce28
+    pristine_git_object: 55e07e2575b33b92ce7bc865f5304d1c9ec58b64
   src/Moov/Sdk/PaymentMethods.cs:
     id: 9df7aeb7e27c
-    last_write_checksum: sha1:3cbc75071bdedcb094e174835f5bc88d184b8fbc
-    pristine_git_object: 39cbab99a215ca60745e21151d9da248b3eee684
+    last_write_checksum: sha1:54cd9c91cf9d563387231d1cc3d07f9657cdafdd
+    pristine_git_object: fe8465a1d873f0c527094a70247866769fa0b911
   src/Moov/Sdk/Ping.cs:
     id: 18f1acdce4d5
-    last_write_checksum: sha1:e16b27a1944d674cfaac12b5353ef025bd7a8b12
-    pristine_git_object: ec2b53fe49e3bb3e66418a52a5ec9a943d992cb6
+    last_write_checksum: sha1:b83e7814e141363f8e23329f20712331918a1a1d
+    pristine_git_object: 37b97c1460c80d0c618c70d52deeb7a6e51a67c3
   src/Moov/Sdk/Products.cs:
     id: 0d86611e1a45
-    last_write_checksum: sha1:ed01601fcb963e9b9d450ddda5aa546ccdacfb36
-    pristine_git_object: 970bbf8e9e0fc31a6a61d33ea828f5a8986fd54c
+    last_write_checksum: sha1:ecc6e826e6894bf05cd2ab35d9bbfe14a2b741bf
+    pristine_git_object: 9f65d674bf1789cbd7b31d06b47151b2bea79c34
   src/Moov/Sdk/Receipts.cs:
     id: d971031e949a
-    last_write_checksum: sha1:0fe4ffb27c0d7e8eebbb37e105daf571a5d14756
-    pristine_git_object: 937db10dc7b11c6d1d12aa13fc86abd66d8a2e23
+    last_write_checksum: sha1:b70cc06b1512b84cb76074c6e6cfda981155a55b
+    pristine_git_object: 5cf5a26b6044cc45fd26868ee78a35e9ad513d33
   src/Moov/Sdk/Representatives.cs:
     id: b3b7522a96fa
-    last_write_checksum: sha1:beffe704e73f48ee251b297b64dba37634ce2321
-    pristine_git_object: ceeb494a9afea852528fb7c2eec79a804d5ee3e8
+    last_write_checksum: sha1:a7771cbaa11fa8cae3ede3b082406a8567c07930
+    pristine_git_object: 0dedb82efc7d63c648d89ec9695437cfdb0731bb
   src/Moov/Sdk/ResolutionLinks.cs:
     id: 271d90b484bb
-    last_write_checksum: sha1:ebc170871f5f1b07db86e5c10b31ad4f230ee7dc
-    pristine_git_object: d632de4b7455b7786fb6015643b1feef97ad12c3
+    last_write_checksum: sha1:d371a1685aa39f1e44716238d7733772e5cbe5ad
+    pristine_git_object: cdfedcbde4b7f0c9668562d59891b6d3cc46282d
   src/Moov/Sdk/SDKConfig.cs:
     id: 9f34dfa7c5b8
-    last_write_checksum: sha1:ac28e21988871364b21d2f09b2f6bfc10d261e8b
-    pristine_git_object: 07a142fabfc6f37bb4d9c2629e9a9789f0b029c7
+    last_write_checksum: sha1:f613bdbe4708acdd582d0a5d785c36381124e053
+    pristine_git_object: c740126216edb30538c8d05c459c13c2f31cf4aa
   src/Moov/Sdk/Scheduling.cs:
     id: ceb49d958cf6
-    last_write_checksum: sha1:479eaa684fbf6c50600545302ea160160558c4f3
-    pristine_git_object: 2f2fae84f191077145b15c03e5ab6205276f09f9
+    last_write_checksum: sha1:d7393905710165d4bf491783ac783e781765aaff
+    pristine_git_object: 6871678ecd97bdd8f41fef0f03e1e0860996aedb
   src/Moov/Sdk/Statements.cs:
     id: fb6728b32750
-    last_write_checksum: sha1:8de5a7490631b5f7bcfbb90942f6262d100d9774
-    pristine_git_object: e73928d9819ae2dff0b42a40fefaeb1b433d6a2e
+    last_write_checksum: sha1:bf68e11c0909e4051908ddd00e58bcb9cca2148d
+    pristine_git_object: 199c54e375cd257b4378680a447be09e58fdc3a0
   src/Moov/Sdk/Support.cs:
     id: 42dc8f40c13d
-    last_write_checksum: sha1:5182d130895bcb34b6cae074a5cfc0f0885fd06a
-    pristine_git_object: 3dbb148ec1d3ea40334767604d6611d977b4ccaf
+    last_write_checksum: sha1:e74722325474d9f3824ad1319a628de19d3bd0bf
+    pristine_git_object: d5b76e362e47175f583407eab0abc7b2c70e4f04
   src/Moov/Sdk/Sweeps.cs:
     id: 1c7f5cc0c212
-    last_write_checksum: sha1:b250dbf08ac4207ef4706e5e19723653df46b6bb
-    pristine_git_object: 062bf9a990c97c0564b0f7db7f12cafb76b20b02
+    last_write_checksum: sha1:e49f5fd80a5e4a1e630ded33b2a8f1ca3106ec91
+    pristine_git_object: 45de884db12463c51020b14d7485f57636da4099
   src/Moov/Sdk/TerminalApplications.cs:
     id: 239440b92b0e
-    last_write_checksum: sha1:62eb0782a55e46b681b122f50cac0bbc9783ed1c
-    pristine_git_object: 77e6979a4f32141ff27009473eb86efec329e9f5
+    last_write_checksum: sha1:4bf6d12b64e1b528f907f17045f79410e6709e5e
+    pristine_git_object: ac0ab607ef990e2da6e9dbe56f1169be55436159
   src/Moov/Sdk/TransferConfig.cs:
     id: 3bd310edb7c2
-    last_write_checksum: sha1:a1aec2dc00edebff60d6a3fc666cc720d3b020b7
-    pristine_git_object: 33322ed1a642a55b149316a626a1d4841e9c1537
+    last_write_checksum: sha1:431051ea952aba2ccf780f51429d029670e9fdc5
+    pristine_git_object: 25dbc12ff8e6a60a78ca1cf799ea8fc67f8475ab
   src/Moov/Sdk/Transfers.cs:
     id: cd6fe1efd358
-    last_write_checksum: sha1:75fba56dcb96769ed61fd56917802e227df1f3b3
-    pristine_git_object: 5af33adaec068705258d22d09f78cf2431f4faed
+    last_write_checksum: sha1:5d458ab51cd9a367bdf010e90352313a5ade0cf2
+    pristine_git_object: 0af2b65342fa24ade26b00c6f4e3f6f2a32393b1
   src/Moov/Sdk/Underwriting.cs:
     id: 47d3d473eb9c
-    last_write_checksum: sha1:7435cac099cd6ffe6b64ef7aca9b6ad903d17d04
-    pristine_git_object: 8ef96ccecb2b0a8129362c7a30c0f3ba63de4b70
+    last_write_checksum: sha1:71ce95e7975a04fea39b84b6c2bc8305e4cd3249
+    pristine_git_object: 978896e09d831402b312939aca0b1f1a648b5596
   src/Moov/Sdk/Utils/AnyDeserializer.cs:
     id: ad29a758c9ea
-    last_write_checksum: sha1:801af402df32be66e287a85426fc8dcde2d4a1d9
-    pristine_git_object: 1e86bf5012cda76d52adb04f3a2a7b83ea566b19
+    last_write_checksum: sha1:ba07a52c4e1ec3fb3e9b12558c7c4e68dc75e10f
+    pristine_git_object: 81855f682863c8a04292ae9004eabfe780abadd7
   src/Moov/Sdk/Utils/BigIntStrConverter.cs:
     id: 22fbcbbc612f
     last_write_checksum: sha1:05fa220e1095fdb51d3e3f2d1724ff47d4468f68
     pristine_git_object: 448281c7e392343bea6233496f56fe8d72a9ee5b
   src/Moov/Sdk/Utils/Constants.cs:
     id: fe23a4eff400
-    last_write_checksum: sha1:87bc0f9d111af08cef019d3b3e2d73c97ce4f764
-    pristine_git_object: 1fd30b1b461fc01b71d36da8048d05cf81b812cc
+    last_write_checksum: sha1:b169dec3bd7ffd4f2296e7225795ffc6909204e8
+    pristine_git_object: 5734e7af06366a555c95a0dd93916d1bd1676476
   src/Moov/Sdk/Utils/DecimalStrConverter.cs:
     id: 1c6ca7ce02fc
     last_write_checksum: sha1:db9a561e0b0d8ed80394917d5a9a0e3eb317629c
@@ -10836,16 +10832,16 @@ trackedFiles:
     pristine_git_object: c50f0070fea1ff20872d98c0679ae9399f758e89
   src/Moov/Sdk/Utils/MoovClientHttpClient.cs:
     id: 2d6d6369304d
-    last_write_checksum: sha1:6957550d542efb999c51ccf27ae6c981565b784a
-    pristine_git_object: f09a2fc3d689bd0bd2b6ac73f1b81ce3810eaea8
+    last_write_checksum: sha1:b6f62a711116f86d2b34bb248904b59ed7df86db
+    pristine_git_object: 30650a5868435222c7ec52f43b9e1f36b831da5b
   src/Moov/Sdk/Utils/OpenEnumConverter.cs:
     id: f6b89d925275
     last_write_checksum: sha1:ca7d9f6aa8ef1dae7e3c9916f1bb1df2eae17cf4
     pristine_git_object: 834de9acb8af8056def9b9a39c16d3cca6fbd59e
   src/Moov/Sdk/Utils/RequestBodySerializer.cs:
     id: 8988d0a7fd9c
-    last_write_checksum: sha1:d4c1b61bf56f65fff609695ebd734587bdfd3d6d
-    pristine_git_object: 7d93c4c7bc64cbed8ecbbff84ca95b8a98b96b64
+    last_write_checksum: sha1:828ef25b6102e23fd2354ac4d4302b0cfec93d59
+    pristine_git_object: c67950408b1d484a375bb091370f2d49b3a2f6b1
   src/Moov/Sdk/Utils/ResponseBodyDeserializer.cs:
     id: 5d5f054b5443
     last_write_checksum: sha1:aec64a4f38c92eb9bca652c9f0b42d1170563e4a
@@ -10856,8 +10852,8 @@ trackedFiles:
     pristine_git_object: 8fd0f6354e64ac2f254bdc1321d613006eb20f0e
   src/Moov/Sdk/Utils/Retries/Retries.cs:
     id: 3861421a3ab8
-    last_write_checksum: sha1:1626ecfd0341f8ee112addfedb736eafd3e35ce2
-    pristine_git_object: 7a5340b48541e2a9baf020b15204357b39b39b3a
+    last_write_checksum: sha1:8921d81d79020e3b44684499e5b820a779edd245
+    pristine_git_object: f545cc08c6c048c095c1bdaea3c94aa752a17fe7
   src/Moov/Sdk/Utils/Retries/RetryConfig.cs:
     id: 4dfa469c8815
     last_write_checksum: sha1:009705c9788359879ead78df194e5b08c30a0c99
@@ -10872,24 +10868,24 @@ trackedFiles:
     pristine_git_object: cf271f4468619a49a91b7fb781bfd33a02c16aba
   src/Moov/Sdk/Utils/URLBuilder.cs:
     id: c5bde4e66b28
-    last_write_checksum: sha1:9970256c3eeaea19a804490376dc336b1a699387
-    pristine_git_object: 0a94c7edbe6fff13d61a4dc9d7ed8e08d5e40223
+    last_write_checksum: sha1:02e19b1b27ae5a88ff9417ebcac992ef66b2729b
+    pristine_git_object: a5c297cde87aa79aaee390d913a91fbb44789368
   src/Moov/Sdk/Utils/Utilities.cs:
     id: ebb372695c19
-    last_write_checksum: sha1:485653413e629b660e2780317b02a484030f2b6b
-    pristine_git_object: 5ff811445f907637ae8b4975d0b4f26594d8af9e
+    last_write_checksum: sha1:999306490573d1a88345ff92b2b33f6af06f4c20
+    pristine_git_object: 18be9e2aa938750d14c6ebc669bc4c6fae5140ac
   src/Moov/Sdk/WalletTransactions.cs:
     id: 1c731236065a
-    last_write_checksum: sha1:228fda12f995a018b9f4afc11994deb628cca23e
-    pristine_git_object: 5b75c981ae3e065d91a34fb8df739db28096b6e4
+    last_write_checksum: sha1:1a46e32282779214df35a7f2f791021d95b88fff
+    pristine_git_object: a2684fcda0f6292e83bf6ccb218318e59521f830
   src/Moov/Sdk/Wallets.cs:
     id: 286e0c99dad2
-    last_write_checksum: sha1:bd5bf83291ec8ea6c7885b3b43692fbe92e0e296
-    pristine_git_object: da9ca0d505fcad7ea9f1d8a9ac28be3a78419166
+    last_write_checksum: sha1:729e0f345b331c6d49aade398ba93b095b568b85
+    pristine_git_object: 6d9ac96620cafbe74ee5aa40e377f87e08470277
   src/Moov/Sdk/Webhooks.cs:
     id: ccc4010ca9fe
-    last_write_checksum: sha1:a8523b4132ec8962132af07553fe11b1baa1573c
-    pristine_git_object: c1005e50d63d2217a5b99d9ec895a8431d1e7bed
+    last_write_checksum: sha1:c3ea5a5e451a4c9b7a3f8035152344850a9fdd81
+    pristine_git_object: f8b3e9035862075e00a3b461892de8f8109edaa2
 examples:
   createAccount:
     speakeasy-default-create-account:
@@ -13309,7 +13305,6 @@ examples:
         "200":
           application/json: [{"eventID": "ns2eh7abvvjv3llz7dwklgo7tu_xfevt", "eventType": "transfer", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"transfer": {"status": "pending"}}, "occurredOn": "2026-08-25T14:00:00Z"}, {"eventID": "lgplcwrtejix5bfoxym5sbn4uy_xfevt", "eventType": "ach-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achDebit": {"status": "initiated"}}, "occurredOn": "2026-08-25T14:00:01Z"}, {"eventID": "2eujpmsezbo2dfqsauwm6vsjqe_xfevt", "eventType": "ach-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achDebit": {"status": "completed"}}, "occurredOn": "2026-08-25T14:00:02Z"}, {"eventID": "2bt3eg7khziuvkwvrpfgbr6bmm_xfevt", "eventType": "ach-credit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achCredit": {"status": "initiated"}}, "occurredOn": "2026-08-25T14:00:03Z"}, {"eventID": "2cefzpmzqzp2blzqdpjbk2p3ou_xfevt", "eventType": "ach-credit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achCredit": {"status": "completed"}}, "occurredOn": "2026-08-25T14:00:04Z"}, {"eventID": "uww2s3fd3vnvtcbd4wyh7vxpou_xfevt", "eventType": "transfer", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"transfer": {"status": "completed"}}, "occurredOn": "2026-08-25T14:00:05Z"}, {"eventID": "2hlvny5xbvoddagp27onxermj4_xfevt", "eventType": "ach-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"achDebit": {"status": "returned"}}, "occurredOn": "2026-08-25T14:05:00Z"}, {"eventID": "rolfxjseibjolp5gqenmpx3a4a_xfevt", "eventType": "wallet-debit", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"walletDebit": {"accountID": "7e4b26c2-b399-49ef-8390-50e1ea44d550", "walletID": "4a1e1e9b-e711-42cb-9558-dad3e40d9e3c", "transactionID": "fffee6fa-7359-4a96-9c95-f09df39f139d", "transactionType": "ach-reversal"}}, "occurredOn": "2026-08-25T14:05:01Z"}, {"eventID": "rkirb4ummrokbnhrknhh7srx6q_xfevt", "eventType": "transfer", "amount": {"currency": "USD", "valueDecimal": "100.00"}, "details": {"transfer": {"status": "reversed"}}, "occurredOn": "2026-08-25T14:05:02Z"}]
 examplesVersion: 1.0.2
-releaseNotes: "## Csharp SDK Changes:\n* `MoovClient.Invoices.UpdateInvoice()`: \n  *  `request.body.Status` **Changed** (Breaking ⚠️)\n* `MoovClient.Transfers.ListTransferEvents()`: **Added**\n* `MoovClient.Invoices.GetInvoice()`:  `response.status[200].content[application/pdf` **Added**\n* `MoovClient.Statements.List()`:  `response.[].AchFees.BankAccountRiskVerification` **Added**\n* `MoovClient.Statements.Get()`:  `response.achFees.BankAccountRiskVerification` **Added**\n* `MoovClient.Transfers.Create()`: \n  *  `request.body.Options.CardPayment` **Changed**\n  *  `response` **Changed**\n  *  `error` **Changed**\n* `MoovClient.Transfers.List()`:  `response.[]` **Changed**\n* `MoovClient.Transfers.BatchGetTransfers()`:  `response.Map<Transfer>` **Changed**\n* `MoovClient.Transfers.Get()`:  `response` **Changed**\n* `MoovClient.Transfers.Update()`:  `response` **Changed**\n* `MoovClient.Transfers.CreateReversal()`: \n  *  `request.body.Amount` **Changed**\n"
 generatedFiles:
   - .gitattributes
   - Moov.Sdk.sln
