@@ -49,16 +49,16 @@ namespace Moov.Sdk.Models.Components
         public TransferPaymentMethodsCard? Card { get; set; }
 
         /// <summary>
-        /// Describes the Apple Pay token used as a transfer's source.
+        /// Describes an Apple Pay token on a Moov account.
         /// </summary>
         [JsonProperty("applePay")]
-        public TransferApplePay? ApplePay { get; set; }
+        public ApplePayResponse? ApplePay { get; set; }
 
         /// <summary>
-        /// Describes the Google Pay token used as a transfer's source.
+        /// Describes a Google Pay token on a Moov account.
         /// </summary>
         [JsonProperty("googlePay")]
-        public TransferGooglePay? GooglePay { get; set; }
+        public GooglePayResponse? GooglePay { get; set; }
 
         /// <summary>
         /// Describes payment card details captured with tap or in-person payment.

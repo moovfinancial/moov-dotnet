@@ -22,17 +22,17 @@ namespace Moov.Sdk.Utils
         /// <summary>
         /// The version of the SDK.
         /// </summary>
-        public const string SdkVersion = "0.0.0-dev.38";
+        public const string SdkVersion = "27.1.0-dev.0";
 
         /// <summary>
         /// The version of the SDK generator used to create this SDK.
         /// </summary>
-        public const string SdkGenVersion = "2.969.7";
+        public const string SdkGenVersion = "2.970.2";
 
         /// <summary>
         /// The version of the OpenAPI document used to generate this SDK.
         /// </summary>
-        public const string OpenApiDocVersion = "dev";
+        public const string OpenApiDocVersion = "v2027.01.00";
     }
 }
 

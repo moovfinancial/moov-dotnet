@@ -75,6 +75,6 @@ namespace Moov.Sdk.Models.Components
         /// The authentication method used for the Google Pay token.
         /// </summary>
         [JsonProperty("authMethod")]
-        public GooglePayResponseAuthMethod? AuthMethod { get; set; }
+        public AuthMethod? AuthMethod { get; set; }
     }
 }

@@ -3,7 +3,7 @@
   <PropertyGroup>
     <IsPackable>true</IsPackable>
     <PackageId>Moov.Sdk</PackageId>
-    <Version>0.0.0-dev.38</Version>
+    <Version>27.1.0-dev.0</Version>
     <TargetFramework>net8.0</TargetFramework>
     <LangVersion>14.0</LangVersion>
     <Authors>Speakeasy</Authors>

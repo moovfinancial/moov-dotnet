@@ -1,4 +1,4 @@
-# GooglePayResponseAuthMethod
+# AuthMethod
 
 The authentication method used for the Google Pay token.
 
@@ -7,7 +7,7 @@ The authentication method used for the Google Pay token.
 ```csharp
 using Moov.Sdk.Models.Components;
 
-var value = GooglePayResponseAuthMethod.PanOnly;
+var value = AuthMethod.PanOnly;
 ```
 
 
