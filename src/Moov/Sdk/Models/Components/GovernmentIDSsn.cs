@@ -12,11 +12,20 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Social security number.
+    /// </summary>
     public class GovernmentIDSsn
     {
+        /// <summary>
+        /// Full social security number.
+        /// </summary>
         [JsonProperty("full")]
         public string? Full { get; set; }
 
+        /// <summary>
+        /// Last four digits of social security number.
+        /// </summary>
         [JsonProperty("lastFour")]
         public string? LastFour { get; set; }
     }

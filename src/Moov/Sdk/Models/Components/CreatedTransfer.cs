@@ -95,12 +95,18 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("cancellations")]
         public List<Cancellation>? Cancellations { get; set; }
 
+        /// <summary>
+        /// Total amount of refunds initiated against the transfer.
+        /// </summary>
         [JsonProperty("refundedAmount")]
         public Amount? RefundedAmount { get; set; }
 
         [JsonProperty("refunds")]
         public List<CardAcquiringRefund>? Refunds { get; set; }
 
+        /// <summary>
+        /// Total amount of disputes initiated against the transfer.
+        /// </summary>
         [JsonProperty("disputedAmount")]
         public Amount? DisputedAmount { get; set; }
 
