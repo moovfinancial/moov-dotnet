@@ -12,6 +12,7 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Models.Components;
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
+    using System;
 
     /// <summary>
     /// Total or markup fee to apply when creating a transfer.
@@ -25,9 +26,12 @@ namespace Moov.Sdk.Models.Components
         public AmountDecimal? Total { get; set; }
 
         /// <summary>
-        /// Markup facilitator fee. Only either `total` or `markup` can be set.
+        /// Markup facilitator fee. Only either `total` or `markup` can be set.<br/>
+        /// <br/>
+        /// Deprecated in v2026.10 and later: a card payment request that sets it returns a `400`. Use `total` instead.
         /// </summary>
+        [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible")]
         [JsonProperty("markup")]
-        public AmountDecimal? Markup { get; set; }
+        public Markup? Markup { get; set; }
     }
 }

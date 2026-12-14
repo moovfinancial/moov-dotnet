@@ -21,6 +21,12 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("transferID")]
         public string? TransferID { get; set; }
 
+        /// <summary>
+        /// ID of the capture this transfer is chained off. Present only if the transfer was created with `source.captureID`, in which case `transferID` is omitted.
+        /// </summary>
+        [JsonProperty("captureID")]
+        public string? CaptureID { get; set; }
+
         [JsonProperty("paymentMethodID")]
         public string? PaymentMethodID { get; set; }
 
