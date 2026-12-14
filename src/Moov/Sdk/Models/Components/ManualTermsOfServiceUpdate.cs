@@ -36,6 +36,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("acceptedUserAgent")]
         public string? AcceptedUserAgent { get; set; }
 
+        /// <summary>
+        /// The URL of the website or app where the terms of service were accepted.
+        /// </summary>
         [JsonProperty("acceptedDomain")]
         public string? AcceptedDomain { get; set; }
     }

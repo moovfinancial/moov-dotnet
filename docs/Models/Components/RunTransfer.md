@@ -1,5 +1,7 @@
 # RunTransfer
 
+Details of the transfer to create when the occurrence runs.
+
 
 ## Fields
 

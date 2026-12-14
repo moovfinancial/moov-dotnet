@@ -17,6 +17,11 @@ namespace Moov.Sdk.Models.Components
     /// </summary>
     public class TerminalConfiguration
     {
+        /// <summary>
+        /// An opaque configuration value for the Moov Terminal SDK. Pass it to the SDK unmodified.<br/>
+        /// <br/>
+        /// The value is sensitive and time-limited. Fetch it when needed rather than caching or logging it.
+        /// </summary>
         [JsonProperty("configuration")]
         public string Configuration { get; set; } = default!;
     }

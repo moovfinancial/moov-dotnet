@@ -12,11 +12,20 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Individual taxpayer identification number.
+    /// </summary>
     public class GovernmentIDItin
     {
+        /// <summary>
+        /// Full individual taxpayer identification number.
+        /// </summary>
         [JsonProperty("full")]
         public string? Full { get; set; }
 
+        /// <summary>
+        /// Last four digits of individual taxpayer identification number.
+        /// </summary>
         [JsonProperty("lastFour")]
         public string? LastFour { get; set; }
     }
