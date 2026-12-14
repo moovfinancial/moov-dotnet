@@ -1,6 +1,6 @@
 # TransferAuthorization
 
-Authorization and capture amounts for an auth-capture `card-payment` transfer.
+Authorization amounts. Only present for auth-capture `card-payment` transfers.
 
 
 ## Fields
