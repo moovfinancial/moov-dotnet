@@ -15,9 +15,15 @@ namespace Moov.Sdk.Models.Components
 
     public class GovernmentID
     {
+        /// <summary>
+        /// Social security number.
+        /// </summary>
         [JsonProperty("ssn")]
         public GovernmentIDSsn? Ssn { get; set; }
 
+        /// <summary>
+        /// Individual taxpayer identification number.
+        /// </summary>
         [JsonProperty("itin")]
         public GovernmentIDItin? Itin { get; set; }
     }

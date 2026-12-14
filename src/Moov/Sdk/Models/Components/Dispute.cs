@@ -45,6 +45,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("transfer")]
         public DisputeTransferDetails Transfer { get; set; } = default!;
 
+        /// <summary>
+        /// The deadline to respond to the dispute by accepting it or submitting evidence.
+        /// </summary>
         [JsonProperty("respondBy")]
         public DateTime RespondBy { get; set; } = default!;
 
