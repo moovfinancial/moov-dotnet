@@ -76,6 +76,12 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("declineReason")]
         public IssuingDeclineReason? DeclineReason { get; set; }
 
+        /// <summary>
+        /// The result of Moov's address verification (AVS) check.
+        /// </summary>
+        [JsonProperty("avsResult")]
+        public IssuingAVSResult? AvsResult { get; set; }
+
         [JsonProperty("createdOn")]
         public DateTime CreatedOn { get; set; } = default!;
 

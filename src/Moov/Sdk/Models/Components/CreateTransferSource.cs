@@ -13,7 +13,7 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, or `transferID`.
+    /// Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, `transferID`, or `captureID` (v2026.10 and later).
     /// </summary>
     public class CreateTransferSource
     {
@@ -24,9 +24,20 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("transferID")]
         public string? TransferID { get; set; }
 
+        /// <summary>
+        /// A `captureID` is used to create a transfer group, associating the new transfer with a capture.<br/>
+        /// As with `transferID`, the new transfer executes when the capture completes and is canceled if the capture fails.<br/>
+        /// Requires a capture from a manual-capture card authorization (for example, a `card-payment` transfer with `captureMethod: manual`); attempting to chain off a capture from an automatic-capture transfer with `captureID` returns a `422`.
+        /// </summary>
+        [JsonProperty("captureID")]
+        public string? CaptureID { get; set; }
+
         [JsonProperty("paymentMethodID")]
         public string? PaymentMethodID { get; set; }
 
+        /// <summary>
+        /// A single-use token that can be used to fund a transfer instead of a saved payment method.
+        /// </summary>
         [JsonProperty("paymentToken")]
         public string? PaymentToken { get; set; }
     }
