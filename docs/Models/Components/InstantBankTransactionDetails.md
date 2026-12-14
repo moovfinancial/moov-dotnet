@@ -1,6 +1,8 @@
 # InstantBankTransactionDetails
 
-Instant-bank specific details about the transaction.
+  Instant-bank specific details about the transaction.
+  
+  WARNING: `instantBankDetails` is removed in all future API versions. Starting with API `v2026.10.00`, use `processingDetails.instantBankCredit` instead.
 
 
 ## Fields
