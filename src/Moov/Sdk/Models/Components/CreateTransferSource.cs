@@ -14,7 +14,7 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, or `transferID`.
+    /// Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, `transferID`, or `captureID` (v2026.10 and later).
     /// </summary>
     public class CreateTransferSource
     {
@@ -28,6 +28,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("paymentMethodID")]
         public string? PaymentMethodID { get; set; }
 
+        /// <summary>
+        /// A single-use token that can be used to fund a transfer instead of a saved payment method.
+        /// </summary>
         [JsonProperty("paymentToken")]
         public string? PaymentToken { get; set; }
 
