@@ -15,9 +15,15 @@ namespace Moov.Sdk.Models.Components
 
     public class UpdateRepresentativeGovernmentID
     {
+        /// <summary>
+        /// Social security number.
+        /// </summary>
         [JsonProperty("ssn")]
         public UpdateRepresentativeSsn? Ssn { get; set; }
 
+        /// <summary>
+        /// Individual taxpayer identification number.
+        /// </summary>
         [JsonProperty("itin")]
         public UpdateRepresentativeItin? Itin { get; set; }
     }

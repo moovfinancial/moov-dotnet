@@ -39,7 +39,7 @@ namespace Moov.Sdk.Models.Components
         public DateTime? RunOn { get; set; }
 
         /// <summary>
-        /// Defines the attributes of a transfer.
+        /// Details of the transfer to create when the occurrence runs.
         /// </summary>
         [JsonProperty("runTransfer")]
         public CreateRunTransfer? RunTransfer { get; set; }

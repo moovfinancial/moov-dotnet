@@ -13,6 +13,9 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Details of the transfer to create when the occurrence runs.
+    /// </summary>
     public class RunTransfer
     {
         [JsonProperty("amount")]
