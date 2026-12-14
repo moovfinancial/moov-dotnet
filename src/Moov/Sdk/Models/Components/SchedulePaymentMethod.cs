@@ -18,9 +18,15 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("paymentMethodID")]
         public string PaymentMethodID { get; set; } = default!;
 
+        /// <summary>
+        /// ACH-specific options to apply to scheduled transfers.
+        /// </summary>
         [JsonProperty("achDetails")]
         public AchDetails? AchDetails { get; set; }
 
+        /// <summary>
+        /// Card-specific options to apply to scheduled transfers.
+        /// </summary>
         [JsonProperty("cardDetails")]
         public CardDetails? CardDetails { get; set; }
     }

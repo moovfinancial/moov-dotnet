@@ -43,12 +43,21 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("canceledOn")]
         public DateTime? CanceledOn { get; set; }
 
+        /// <summary>
+        /// Timestamp the occurrence is scheduled to run its transfer after.
+        /// </summary>
         [JsonProperty("runOn")]
         public DateTime RunOn { get; set; } = default!;
 
+        /// <summary>
+        /// Details of the transfer to create when the occurrence runs.
+        /// </summary>
         [JsonProperty("runTransfer")]
         public RunTransfer RunTransfer { get; set; } = default!;
 
+        /// <summary>
+        /// Timestamp when the occurrence ran. Present only after the occurrence has run.
+        /// </summary>
         [JsonProperty("ranOn")]
         public DateTime? RanOn { get; set; }
 

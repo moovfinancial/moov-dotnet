@@ -39,6 +39,11 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("statementDescriptor")]
         public string? StatementDescriptor { get; set; }
 
+        /// <summary>
+        /// A minimum target balance for the sweep wallet. If the balance falls below the minimumBalance, money is pulled in.<br/>
+        ///   <br/>
+        ///   If there is excess money above the minimumBalance, the amount is pushed out.
+        /// </summary>
         [JsonProperty("minimumBalance")]
         public string? MinimumBalance { get; set; }
 

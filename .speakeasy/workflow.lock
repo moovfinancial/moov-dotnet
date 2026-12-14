@@ -1,19 +1,19 @@
-speakeasyVersion: 1.811.0
+speakeasyVersion: 1.814.4
 sources:
     latest:
         sourceNamespace: api-v2026.04.00
-        sourceRevisionDigest: sha256:29b35d32a2b2a509ce740aa0df0164017299c30a77caa56765c5c608ae49f5e8
-        sourceBlobDigest: sha256:2591b46acc208759c13d838502419105618bfa48cb130e990cc74e6211b819c2
+        sourceRevisionDigest: sha256:69305a232cd0eb06beed3bb346e239ffaa3514352f5f31656bbba07977d96f6a
+        sourceBlobDigest: sha256:c0590655ace675a038586b1b309e3163b545d4590e4d9e078acdfd28d71faa76
         tags:
             - latest
 targets:
     latest:
         source: latest
         sourceNamespace: api-v2026.04.00
-        sourceRevisionDigest: sha256:29b35d32a2b2a509ce740aa0df0164017299c30a77caa56765c5c608ae49f5e8
-        sourceBlobDigest: sha256:2591b46acc208759c13d838502419105618bfa48cb130e990cc74e6211b819c2
+        sourceRevisionDigest: sha256:69305a232cd0eb06beed3bb346e239ffaa3514352f5f31656bbba07977d96f6a
+        sourceBlobDigest: sha256:c0590655ace675a038586b1b309e3163b545d4590e4d9e078acdfd28d71faa76
         codeSamplesNamespace: v2026.04.00-csharp-code-samples
-        codeSamplesRevisionDigest: sha256:f8e0c091631f0db7c045415e60b7add9409aaee362a9eef33b67bf532ac6a75a
+        codeSamplesRevisionDigest: sha256:b451d52022010aefcae1fe40424c214c850fb751f1602ecb2546e4aab89341b8
 workflow:
     workflowVersion: 1.0.0
     speakeasyVersion: latest

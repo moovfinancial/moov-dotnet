@@ -12,6 +12,9 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Card-specific options to apply to scheduled transfers.
+    /// </summary>
     public class CardDetails
     {
         /// <summary>

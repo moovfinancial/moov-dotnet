@@ -46,6 +46,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("invoiceDate")]
         public DateTime? InvoiceDate { get; set; }
 
+        /// <summary>
+        /// A notification email will be sent to the customer once the invoice is 24 hours past due, or 24 hours after the invoice is sent if that is later.
+        /// </summary>
         [JsonProperty("dueDate")]
         public DateTime? DueDate { get; set; }
 
