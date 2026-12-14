@@ -16,6 +16,7 @@ generation:
     sharedNestedComponentsJan2026: false
     nameOverrideFeb2026: false
     openSingleValueEnumsOct2026: false
+    binaryContentMediaTypeDec2026: false
   auth:
     oAuth2ClientCredentialsEnabled: true
     oAuth2PasswordEnabled: true
@@ -32,7 +33,7 @@ generation:
     generateNewTests: true
     skipResponseBodyAssertions: false
 csharp:
-  version: 25.3.8
+  version: 25.3.9
   additionalDependencies: []
   author: Speakeasy
   baseErrorName: MoovException
@@ -44,6 +45,11 @@ csharp:
   enableCancellationToken: true
   enableFormatting: false
   enableSourceLink: true
+  fixFlags:
+    errorOnStreamEndBeforeSentinel: false
+    parseDecimalStringsInvariant: false
+    skipAfterSuccessHookOnError: false
+    spreadAdditionalProperties: false
   flattenGlobalSecurity: true
   flatteningOrder: parameters-first
   forwardCompatibleEnumsByDefault: false

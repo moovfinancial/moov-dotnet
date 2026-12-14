@@ -15,7 +15,9 @@ namespace Moov.Sdk.Models.Components
     using System;
 
     /// <summary>
-    /// DEPRECATED: use `InstantBankTransactionDetails` instead (v2026.04.00 or later). RTP specific details about the transaction.
+    /// DEPRECATED: Update to API `v2026.10.00` and use `processingDetails.instantBankCredit` instead. <br/>
+    /// <br/>
+    ///   RTP specific details about the transaction.
     /// </summary>
     [Obsolete("This will be removed in a future release, please migrate away from it as soon as possible")]
     public class RTPTransactionDetails

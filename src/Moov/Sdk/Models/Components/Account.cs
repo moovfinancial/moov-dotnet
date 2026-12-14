@@ -84,12 +84,21 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("settings")]
         public Settings? Settings { get; set; }
 
+        /// <summary>
+        /// The date and time the account was created.
+        /// </summary>
         [JsonProperty("createdOn")]
         public DateTime CreatedOn { get; set; } = default!;
 
+        /// <summary>
+        /// The date and time the account was updated.
+        /// </summary>
         [JsonProperty("updatedOn")]
         public DateTime UpdatedOn { get; set; } = default!;
 
+        /// <summary>
+        /// The date and time the account was disconnected.
+        /// </summary>
         [JsonProperty("disconnectedOn")]
         public DateTime? DisconnectedOn { get; set; }
     }
