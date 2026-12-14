@@ -1,5 +1,7 @@
 # CardDetails
 
+Card-specific options to apply to scheduled transfers.
+
 
 ## Fields
 
