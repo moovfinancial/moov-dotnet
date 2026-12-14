@@ -48,6 +48,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("taxID")]
         public TaxIDUpdate? TaxID { get; set; }
 
+        /// <summary>
+        /// Whether individuals who own 25% or more of the business have been identified within representatives.
+        /// </summary>
         [JsonProperty("ownersProvided")]
         public bool? OwnersProvided { get; set; }
 

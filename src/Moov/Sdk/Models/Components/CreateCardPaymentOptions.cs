@@ -25,10 +25,9 @@ namespace Moov.Sdk.Models.Components
         public string? DynamicDescriptor { get; set; }
 
         /// <summary>
-        /// Specifies the nature and initiator of a transaction. <br/>
+        /// Specifies the nature and initiator of a transaction.<br/>
         /// <br/>
-        /// Crucial for recurring and merchant-initiated transactions as per card scheme rules. <br/>
-        /// Omit for customer-initiated e-commerce transactions.
+        /// Not supported in v2026.10 and later when the source is a `card-payment`, `apple-pay`, or `google-pay` payment method.
         /// </summary>
         [JsonProperty("transactionSource")]
         public TransactionSource? TransactionSource { get; set; }

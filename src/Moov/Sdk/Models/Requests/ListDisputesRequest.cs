@@ -41,13 +41,13 @@ namespace Moov.Sdk.Models.Requests
         public DateTime? EndDateTime { get; set; }
 
         /// <summary>
-        /// Optional date-time which exclusively filters all disputes with respond by before this date-time.
+        /// Optional date-time which filters all disputes with respond by at or after this date-time.
         /// </summary>
         [SpeakeasyMetadata("queryParam:style=form,explode=false,name=respondStartDateTime")]
         public DateTime? RespondStartDateTime { get; set; }
 
         /// <summary>
-        /// Optional date-time which exclusively filters all disputes with respond by before this date-time.
+        /// Optional date-time which filters all disputes with respond by before this date-time.
         /// </summary>
         [SpeakeasyMetadata("queryParam:style=form,explode=false,name=respondEndDateTime")]
         public DateTime? RespondEndDateTime { get; set; }
