@@ -68,14 +68,18 @@ namespace Moov.Sdk.Models.Components
         public CardTransactionDetails? CardDetails { get; set; }
 
         /// <summary>
-        /// DEPRECATED: use `InstantBankTransactionDetails` instead (v2026.04.00 or later). RTP specific details about the transaction.
+        /// DEPRECATED: Update to API `v2026.10.00` and use `processingDetails.instantBankCredit` instead. <br/>
+        /// <br/>
+        ///   RTP specific details about the transaction.
         /// </summary>
         [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible")]
         [JsonProperty("rtpDetails")]
         public RTPTransactionDetails? RtpDetails { get; set; }
 
         /// <summary>
-        /// Instant-bank specific details about the transaction.
+        /// Instant-bank specific details about the transaction.<br/>
+        ///   <br/>
+        ///   WARNING: `instantBankDetails` is removed in all future API versions. Starting with API `v2026.10.00`, use `processingDetails.instantBankCredit` instead.
         /// </summary>
         [JsonProperty("instantBankDetails")]
         public InstantBankTransactionDetails? InstantBankDetails { get; set; }
