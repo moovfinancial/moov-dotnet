@@ -552,7 +552,7 @@ namespace Moov.Sdk
         /// </summary>
         public class SDKBuilder
         {
-            private SDKConfig _sdkConfig = new SDKConfig(client: new MoovClientHttpClient());
+            private SDKConfig _sdkConfig = new SDKConfig(client: null, createDefaultClient: false);
 
             public SDKBuilder() { }
 
@@ -623,6 +623,7 @@ namespace Moov.Sdk
             /// </summary>
             public MoovClient Build()
             {
+              _sdkConfig.Client ??= new MoovClientHttpClient();
               return new MoovClient(_sdkConfig);
             }
 
