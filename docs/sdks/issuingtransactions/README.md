@@ -4,6 +4,37 @@
 
 ### Available Operations
 
+* [CreateRTAConfig](#creatertaconfig) - Create the account's real-time authorization (RTA) configuration.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+* [GetRTAConfig](#getrtaconfig) - Retrieve the account's real-time authorization configuration, including Moov's defaults where applicable for unset values.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
+* [UpdateRTAConfig](#updatertaconfig) - Update the account's real-time authorization configuration.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+* [CreateRTASigningSecret](#creatertasigningsecret) - Generate a new primary signing secret. The previous primary secret becomes the secondary secret, and any
+earlier secondary secret is retired. The response is the only time Moov returns the secret value.
+
+Requires an existing configuration.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+* [ListRTASigningSecrets](#listrtasigningsecrets) - List the account's signing secrets. Secret values are not returned.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
+* [RetireRTASigningSecret](#retirertasigningsecret) - Retire a secondary signing secret after you stop using it to verify messages, so Moov stops signing with it.
+
+If you do not retire it, Moov retires it when you generate the next secret.
+
+You cannot retire the primary secret. Generate a new one instead.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
 * [ListActivity](#listactivity) - List issued card activity associated with a Moov account.
 
 Activity includes authorizations and settlements in a single list.
@@ -34,6 +65,273 @@ you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
 
 To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/) 
 you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
+
+## CreateRTAConfig
+
+Create the account's real-time authorization (RTA) configuration.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="createRTAConfig" method="post" path="/issuing/real-time-authorization/{accountID}/config" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.CreateRTAConfigAsync(
+    accountID: "<id>",
+    body: new CreateRTAConfig() {
+        NotificationURL = "https://royal-precedent.info",
+    }
+);
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+| `Body`                                                                 | [CreateRTAConfig](../../Models/Components/CreateRTAConfig.md)          | :heavy_check_mark:                                                     | N/A                                                                    |
+
+### Response
+
+**[CreateRTAConfigResponse](../../Models/Requests/CreateRTAConfigResponse.md)**
+
+### Errors
+
+| Error Type                            | Status Code                           | Content Type                          |
+| ------------------------------------- | ------------------------------------- | ------------------------------------- |
+| Moov.Sdk.Models.Errors.GenericError   | 400, 409                              | application/json                      |
+| Moov.Sdk.Models.Errors.RTAConfigError | 422                                   | application/json                      |
+| Moov.Sdk.Models.Errors.APIException   | 4XX, 5XX                              | \*/\*                                 |
+
+## GetRTAConfig
+
+Retrieve the account's real-time authorization configuration, including Moov's defaults where applicable for unset values.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="getRTAConfig" method="get" path="/issuing/real-time-authorization/{accountID}/config" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.GetRTAConfigAsync(accountID: "<id>");
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+
+### Response
+
+**[GetRTAConfigResponse](../../Models/Requests/GetRTAConfigResponse.md)**
+
+### Errors
+
+| Error Type                          | Status Code                         | Content Type                        |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| Moov.Sdk.Models.Errors.APIException | 4XX, 5XX                            | \*/\*                               |
+
+## UpdateRTAConfig
+
+Update the account's real-time authorization configuration.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="updateRTAConfig" method="patch" path="/issuing/real-time-authorization/{accountID}/config" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.UpdateRTAConfigAsync(
+    accountID: "<id>",
+    body: new UpdateRTAConfig() {}
+);
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+| `Body`                                                                 | [UpdateRTAConfig](../../Models/Components/UpdateRTAConfig.md)          | :heavy_check_mark:                                                     | N/A                                                                    |
+
+### Response
+
+**[UpdateRTAConfigResponse](../../Models/Requests/UpdateRTAConfigResponse.md)**
+
+### Errors
+
+| Error Type                            | Status Code                           | Content Type                          |
+| ------------------------------------- | ------------------------------------- | ------------------------------------- |
+| Moov.Sdk.Models.Errors.GenericError   | 400, 409                              | application/json                      |
+| Moov.Sdk.Models.Errors.RTAConfigError | 422                                   | application/json                      |
+| Moov.Sdk.Models.Errors.APIException   | 4XX, 5XX                              | \*/\*                                 |
+
+## CreateRTASigningSecret
+
+Generate a new primary signing secret. The previous primary secret becomes the secondary secret, and any
+earlier secondary secret is retired. The response is the only time Moov returns the secret value.
+
+Requires an existing configuration.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="createRTASigningSecret" method="post" path="/issuing/real-time-authorization/{accountID}/signing-secrets" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.CreateRTASigningSecretAsync(accountID: "<id>");
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+
+### Response
+
+**[CreateRTASigningSecretResponse](../../Models/Requests/CreateRTASigningSecretResponse.md)**
+
+### Errors
+
+| Error Type                          | Status Code                         | Content Type                        |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| Moov.Sdk.Models.Errors.GenericError | 400, 409                            | application/json                    |
+| Moov.Sdk.Models.Errors.APIException | 4XX, 5XX                            | \*/\*                               |
+
+## ListRTASigningSecrets
+
+List the account's signing secrets. Secret values are not returned.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="listRTASigningSecrets" method="get" path="/issuing/real-time-authorization/{accountID}/signing-secrets" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.ListRTASigningSecretsAsync(accountID: "<id>");
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+
+### Response
+
+**[ListRTASigningSecretsResponse](../../Models/Requests/ListRTASigningSecretsResponse.md)**
+
+### Errors
+
+| Error Type                          | Status Code                         | Content Type                        |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| Moov.Sdk.Models.Errors.APIException | 4XX, 5XX                            | \*/\*                               |
+
+## RetireRTASigningSecret
+
+Retire a secondary signing secret after you stop using it to verify messages, so Moov stops signing with it.
+
+If you do not retire it, Moov retires it when you generate the next secret.
+
+You cannot retire the primary secret. Generate a new one instead.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="retireRTASigningSecret" method="delete" path="/issuing/real-time-authorization/{accountID}/signing-secrets/{signingSecretID}" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.RetireRTASigningSecretAsync(
+    accountID: "<id>",
+    signingSecretID: "<id>"
+);
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+| `SigningSecretID`                                                      | *string*                                                               | :heavy_check_mark:                                                     | N/A                                                                    |
+
+### Response
+
+**[RetireRTASigningSecretResponse](../../Models/Requests/RetireRTASigningSecretResponse.md)**
+
+### Errors
+
+| Error Type                          | Status Code                         | Content Type                        |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| Moov.Sdk.Models.Errors.GenericError | 400, 409                            | application/json                    |
+| Moov.Sdk.Models.Errors.APIException | 4XX, 5XX                            | \*/\*                               |
 
 ## ListActivity
 

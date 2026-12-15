@@ -23,6 +23,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("recurrenceRule")]
         public string RecurrenceRule { get; set; } = default!;
 
+        /// <summary>
+        /// Details of the transfer to create when the occurrence runs.
+        /// </summary>
         [JsonProperty("runTransfer")]
         public RunTransfer RunTransfer { get; set; } = default!;
 

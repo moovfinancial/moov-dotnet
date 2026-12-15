@@ -17,7 +17,7 @@ namespace Moov.Sdk.Models.Components
     public class CreateTransfer
     {
         /// <summary>
-        /// Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, or `transferID`.
+        /// Where funds for a transfer originate. For the source, you must include exactly one of `paymentMethodID`, `paymentToken`, `transferID`, or `captureID` (v2026.10 and later).
         /// </summary>
         [JsonProperty("source")]
         public CreateTransferSource Source { get; set; } = default!;

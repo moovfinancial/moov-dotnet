@@ -1,0 +1,14 @@
+# CreatedRTASigningSecret
+
+A new signing secret, including its value. Moov returns the value only once when it is first created.
+
+
+## Fields
+
+| Field                                                                                 | Type                                                                                  | Required                                                                              | Description                                                                           |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `SigningSecretID`                                                                     | *string*                                                                              | :heavy_check_mark:                                                                    | N/A                                                                                   |
+| `Status`                                                                              | [RTASigningSecretStatus](../../Models/Components/RTASigningSecretStatus.md)           | :heavy_check_mark:                                                                    | Where a signing secret is in its rotation.                                            |
+| `CreatedOn`                                                                           | [DateTime](https://learn.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0) | :heavy_check_mark:                                                                    | N/A                                                                                   |
+| `RetiredOn`                                                                           | [DateTime](https://learn.microsoft.com/en-us/dotnet/api/system.datetime?view=net-5.0) | :heavy_minus_sign:                                                                    | N/A                                                                                   |
+| `Secret`                                                                              | *string*                                                                              | :heavy_check_mark:                                                                    | The secret value. Store it securely. Moov does not return it again.                   |
