@@ -33,7 +33,7 @@ generation:
     generateNewTests: true
     skipResponseBodyAssertions: false
 csharp:
-  version: 27.1.0-dev.1
+  version: 27.1.0-dev.2
   additionalDependencies: []
   author: Speakeasy
   baseErrorName: MoovException

@@ -32,5 +32,11 @@ namespace Moov.Sdk.Models.Components
 
         [JsonProperty("failureCode")]
         public CardTransactionFailureCode? FailureCode { get; set; }
+
+        /// <summary>
+        /// A user-friendly description about the failure. Present only if failureCode is set.
+        /// </summary>
+        [JsonProperty("failureDescription")]
+        public string? FailureDescription { get; set; }
     }
 }

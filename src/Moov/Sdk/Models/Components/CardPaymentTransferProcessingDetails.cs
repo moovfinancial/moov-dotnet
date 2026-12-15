@@ -31,6 +31,12 @@ namespace Moov.Sdk.Models.Components
         public CardTransactionFailureCode? FailureCode { get; set; }
 
         /// <summary>
+        /// A user-friendly description about the failure. Present only if failureCode is set.
+        /// </summary>
+        [JsonProperty("failureDescription")]
+        public string? FailureDescription { get; set; }
+
+        /// <summary>
         /// The retrieval reference number assigned by the card network to the card payment.
         /// </summary>
         [JsonProperty("retrievalReferenceNumber")]
