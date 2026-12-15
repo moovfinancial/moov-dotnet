@@ -101,9 +101,15 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("groupID")]
         public string? GroupID { get; set; }
 
+        /// <summary>
+        /// Total amount of refunds initiated against the transfer.
+        /// </summary>
         [JsonProperty("refundedAmount")]
         public AmountDecimal? RefundedAmount { get; set; }
 
+        /// <summary>
+        /// Total amount of disputes initiated against the transfer.
+        /// </summary>
         [JsonProperty("disputedAmount")]
         public AmountDecimal? DisputedAmount { get; set; }
 
@@ -149,8 +155,7 @@ namespace Moov.Sdk.Models.Components
         public TransferAmountDetails? AmountDetails { get; set; }
 
         /// <summary>
-        /// Authorization amounts.<br/>
-        /// This field is present only for an auth-capture `card-payment` transfer.
+        /// Authorization amounts. Only present for auth-capture `card-payment` transfers.
         /// </summary>
         [JsonProperty("authorization")]
         public TransferAuthorization? Authorization { get; set; }

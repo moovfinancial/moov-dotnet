@@ -58,9 +58,17 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("taxIDProvided")]
         public bool? TaxIDProvided { get; set; }
 
+        /// <summary>
+        /// Add representatives with the <a href="https://docs.moov.io/api/moov-accounts/representatives/create/">add a representative endpoint</a>.
+        /// </summary>
         [JsonProperty("representatives")]
         public List<Representative>? Representatives { get; set; }
 
+        /// <summary>
+        /// Whether individuals who own 25% or more of the business have been identified within representatives.<br/>
+        /// <br/>
+        ///   Once all representatives have been added, update `profile.business.ownersProvided` with the <a href="https://docs.moov.io/api/moov-accounts/accounts/patch/">update an account endpoint</a>.
+        /// </summary>
         [JsonProperty("ownersProvided")]
         public bool OwnersProvided { get; set; } = default!;
 

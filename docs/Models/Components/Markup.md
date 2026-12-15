@@ -1,0 +1,15 @@
+# ~~Markup~~
+
+Markup facilitator fee. Only either `total` or `markup` can be set.
+
+Deprecated in v2026.10 and later: a card payment request that sets it returns a `400`. Use `total` instead.
+
+> :warning: **DEPRECATED**: This will be removed in a future release, please migrate away from it as soon as possible.
+
+
+## Fields
+
+| Field                                                                                                                                 | Type                                                                                                                                  | Required                                                                                                                              | Description                                                                                                                           | Example                                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
+| `Currency`                                                                                                                            | *string*                                                                                                                              | :heavy_check_mark:                                                                                                                    | A 3-letter ISO 4217 currency code.                                                                                                    | USD                                                                                                                                   |
+| `ValueDecimal`                                                                                                                        | *string*                                                                                                                              | :heavy_check_mark:                                                                                                                    | A decimal-formatted numerical string that represents up to 9 decimal place precision. <br/><br/>For example, $12.987654321 is '12.987654321'. | 12.987654321                                                                                                                          |

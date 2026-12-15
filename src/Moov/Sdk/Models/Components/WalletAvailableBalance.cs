@@ -28,6 +28,11 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("value")]
         public long Value { get; set; } = default!;
 
+        /// <summary>
+        /// A decimal-formatted numerical string that represents up to 9 decimal place precision. <br/>
+        /// <br/>
+        /// For example, $12.987654321 is '12.987654321'.
+        /// </summary>
         [JsonProperty("valueDecimal")]
         public string ValueDecimal { get; set; } = default!;
     }

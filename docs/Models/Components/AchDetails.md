@@ -1,5 +1,7 @@
 # AchDetails
 
+ACH-specific options to apply to scheduled transfers.
+
 
 ## Fields
 

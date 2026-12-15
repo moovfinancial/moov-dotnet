@@ -45,5 +45,11 @@ namespace Moov.Sdk.Models.Components
 
         [JsonProperty("foreignID")]
         public string? ForeignID { get; set; }
+
+        /// <summary>
+        /// The reported payment and reason, present only on tickets created from a payment report.
+        /// </summary>
+        [JsonProperty("paymentReport")]
+        public TicketPaymentReport? PaymentReport { get; set; }
     }
 }

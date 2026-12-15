@@ -40,12 +40,16 @@ namespace Moov.Sdk
         /// <summary>
         /// Initializes a new instance of the SDKConfig struct with default values.
         /// </summary>
-        public SDKConfig(IMoovClientHttpClient? client = null)
+        public SDKConfig(IMoovClientHttpClient? client = null) : this(client, createDefaultClient: true)
         {
-            Client = client ?? new MoovClientHttpClient();
+        }
+
+        internal SDKConfig(IMoovClientHttpClient? client, bool createDefaultClient)
+        {
+            Client = client ?? (createDefaultClient ? new MoovClientHttpClient() : null!);
             ServerUrl = "";
             ServerIndex = 0;
-            UserAgent = "speakeasy-sdk/csharp 0.0.0-dev.38 2.969.7 dev Moov.Sdk";
+            UserAgent = "speakeasy-sdk/csharp 0.0.0-dev.39 2.973.3 dev Moov.Sdk";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;
