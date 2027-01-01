@@ -19,12 +19,21 @@ namespace Moov.Sdk.Models.Components
     /// </summary>
     public class Underwriting
     {
+        /// <summary>
+        /// The average transaction amount, in whole US dollars.
+        /// </summary>
         [JsonProperty("averageTransactionSize")]
         public long AverageTransactionSize { get; set; } = default!;
 
+        /// <summary>
+        /// The largest single transaction amount, in whole US dollars.
+        /// </summary>
         [JsonProperty("maxTransactionSize")]
         public long MaxTransactionSize { get; set; } = default!;
 
+        /// <summary>
+        /// The average total transaction volume per month, in whole US dollars.
+        /// </summary>
         [JsonProperty("averageMonthlyTransactionVolume")]
         public long AverageMonthlyTransactionVolume { get; set; } = default!;
 
@@ -32,12 +41,21 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("status")]
         public UnderwritingStatus Status { get; set; } = default!;
 
+        /// <summary>
+        /// The percentage of transactions by customer type. Should total 100.
+        /// </summary>
         [JsonProperty("volumeByCustomerType")]
         public VolumeByCustomerType VolumeByCustomerType { get; set; } = default!;
 
+        /// <summary>
+        /// Describes the distribution of card transactions by payment type. Should total 100.
+        /// </summary>
         [JsonProperty("cardVolumeDistribution")]
         public CardVolumeDistribution CardVolumeDistribution { get; set; } = default!;
 
+        /// <summary>
+        /// Details about how the business fulfills orders.
+        /// </summary>
         [JsonProperty("fulfillment")]
         public FulfillmentDetails Fulfillment { get; set; } = default!;
     }

@@ -30,8 +30,8 @@ namespace Moov.Sdk
         /// </summary>
         /// <param name="accountID">Description not available.</param>
         /// <param name="title">Allows filtering products by title. This supports partial matches and is case-insensitive.</param>
-        /// <param name="skip">Description not available.</param>
-        /// <param name="count">Page size. When omitted, the server defaults to `200`.</param>
+        /// <param name="skip">The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.</param>
+        /// <param name="count">Maximum number of results to return per page. When omitted, the server defaults to `200`.</param>
         /// <param name="cancellationToken">An optional cancellation token to signal when the operation should be aborted.</param>
         /// <returns>An awaitable task that returns a <see cref="ListProductsResponse"/> response envelope when completed.</returns>
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="accountID"/> is null.</exception>
@@ -147,8 +147,8 @@ namespace Moov.Sdk
         /// </summary>
         /// <param name="accountID">Description not available.</param>
         /// <param name="title">Allows filtering products by title. This supports partial matches and is case-insensitive.</param>
-        /// <param name="skip">Description not available.</param>
-        /// <param name="count">Page size. When omitted, the server defaults to `200`.</param>
+        /// <param name="skip">The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.</param>
+        /// <param name="count">Maximum number of results to return per page. When omitted, the server defaults to `200`.</param>
         /// <param name="cancellationToken">An optional cancellation token to signal when the operation should be aborted.</param>
         /// <returns>An awaitable task that returns a <see cref="ListProductsResponse"/> response envelope when completed.</returns>
         /// <exception cref="ArgumentNullException">The required parameter <paramref name="accountID"/> is null.</exception>

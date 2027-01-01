@@ -26,7 +26,7 @@ namespace Moov.Sdk.Models.Components
         public string? ReturnURL { get; set; }
 
         /// <summary>
-        /// Optional URL to your organization's terms of service.
+        /// Your terms of service URL.
         /// </summary>
         [JsonProperty("termsOfServiceURL")]
         public string? TermsOfServiceURL { get; set; }
@@ -58,6 +58,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("feePlanCodes")]
         public List<string> FeePlanCodes { get; set; } = default!;
 
+        /// <summary>
+        /// Optional account details used to prefill the onboarding form for the invitee.
+        /// </summary>
         [JsonProperty("prefill")]
         public CreateAccount? Prefill { get; set; }
     }
