@@ -113,6 +113,18 @@ WebhookData.CreateWebhookDataInvoiceUpdated(/* values here */);
 WebhookData.CreateWebhookDataNetworkIDUpdated(/* values here */);
 ```
 
+### WebhookDataPaymentLinkCreated
+
+```csharp
+WebhookData.CreateWebhookDataPaymentLinkCreated(/* values here */);
+```
+
+### WebhookDataPaymentLinkUpdated
+
+```csharp
+WebhookData.CreateWebhookDataPaymentLinkUpdated(/* values here */);
+```
+
 ### WebhookDataPaymentMethodEnabled
 
 ```csharp

@@ -20,6 +20,9 @@ namespace Moov.Sdk.Models.Components
     /// </summary>
     public class CardIssuing
     {
+        /// <summary>
+        /// Estimated transaction activity for spending on issued cards.
+        /// </summary>
         [JsonProperty("estimatedActivity")]
         public EstimatedActivity? EstimatedActivity { get; set; }
     }

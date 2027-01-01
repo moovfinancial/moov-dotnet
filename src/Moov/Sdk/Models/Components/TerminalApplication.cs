@@ -12,6 +12,7 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Models.Components;
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
+    using System.Collections.Generic;
 
     /// <summary>
     /// Describes a terminal application.
@@ -49,7 +50,11 @@ namespace Moov.Sdk.Models.Components
         public string? PackageName { get; set; }
 
         /// <summary>
-        /// A cryptographic hash of the signing key for the application. Will be returned if platform is `android`.
+        /// For Android, this field returns the original SHA-256 fingerprint as stored.<br/>
+        /// <br/>
+        /// Register every SHA-256 fingerprint that Play Console lists for the Play app signing key certificate. Do not register the upload key fingerprint, SHA-1 fingerprints, or fingerprints from local or debug keys (for example, those shown by `keytool -list`, `./gradlew signingReport`, or a debug keystore).<br/>
+        /// <br/>
+        /// From v2027.01 onward, Android responses also include `sha256Digests` with all digests and their registration statuses. In v2027.01 and later, use `sha256Digests`.
         /// </summary>
         [JsonProperty("sha256Digest")]
         public string? Sha256Digest { get; set; }
@@ -59,5 +64,11 @@ namespace Moov.Sdk.Models.Components
         /// </summary>
         [JsonProperty("versionCode")]
         public string? VersionCode { get; set; }
+
+        /// <summary>
+        /// All signing digests and their registration statuses. Android responses include both `sha256Digest` and `sha256Digests`. The original digest is first in the list, and `sha256Digest` returns it as stored. New integrations should read `sha256Digests`.
+        /// </summary>
+        [JsonProperty("sha256Digests")]
+        public List<SigningDigest>? Sha256Digests { get; set; }
     }
 }

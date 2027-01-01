@@ -13,6 +13,9 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
     using System;
 
+    /// <summary>
+    /// How the business operates and interacts with its customers.
+    /// </summary>
     public enum BusinessPresence
     {
         [JsonProperty("commercial-office")]

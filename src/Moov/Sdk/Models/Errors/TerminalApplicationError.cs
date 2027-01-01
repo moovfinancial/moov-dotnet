@@ -32,6 +32,9 @@ namespace Moov.Sdk.Models.Errors
         [JsonProperty("versionCode")]
         public string? VersionCode { get; set; }
 
+        [JsonProperty("sha256Digests")]
+        public string? Sha256Digests { get; set; }
+
         [JsonProperty("-")]
         public HTTPMetadata HttpMeta { get; set; } = default!;
     }
@@ -58,6 +61,9 @@ namespace Moov.Sdk.Models.Errors
         [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible. Use TerminalApplicationError.Payload.VersionCode instead.")]
         public string? VersionCode { get; set; }
 
+        [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible. Use TerminalApplicationError.Payload.Sha256Digests instead.")]
+        public string? Sha256Digests { get; set; }
+
         [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible. Use TerminalApplicationError.Payload.HttpMeta instead.")]
         public HTTPMetadata HttpMeta { get; set; } = default!;
 
@@ -76,6 +82,7 @@ namespace Moov.Sdk.Models.Errors
            PackageName = payload.PackageName;
            Sha256Digest = payload.Sha256Digest;
            VersionCode = payload.VersionCode;
+           Sha256Digests = payload.Sha256Digests;
            HttpMeta = payload.HttpMeta;
            #pragma warning restore CS0618
         }

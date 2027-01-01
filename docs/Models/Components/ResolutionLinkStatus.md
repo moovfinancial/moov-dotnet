@@ -1,7 +1,5 @@
 # ResolutionLinkStatus
 
-The status of a resolution link.
-
 ## Example Usage
 
 ```csharp

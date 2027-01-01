@@ -13,8 +13,14 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Terms of service acceptance is required for every Moov account that uses wallets, send-funds or collect-funds capabilities.
+    /// </summary>
     public class TermsOfServicePayloadUpdate
     {
+        /// <summary>
+        /// Generate a token with the <a href="https://docs.moov.io/api/moov-accounts/accounts/get-tos/">Terms of Service endpoint</a>.
+        /// </summary>
         [JsonProperty("token")]
         public string? Token { get; set; }
 

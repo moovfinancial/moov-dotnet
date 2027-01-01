@@ -13,6 +13,9 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
     using System;
 
+    /// <summary>
+    /// Where the business's customers are located.
+    /// </summary>
     public enum GeographicReach
     {
         [JsonProperty("international-only")]
