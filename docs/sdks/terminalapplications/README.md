@@ -20,6 +20,10 @@ you'll need to specify the `/terminal-applications.read` scope.
 
 To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/) 
 you'll need to specify the `/terminal-applications.write` scope.
+* [AddSigningDigests](#addsigningdigests) - Add signing digests to an Android terminal application.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/terminal-applications.write` scope.
 * [CreateVersion](#createversion) - Register a new version of a terminal application. For Android applications, this is used to register a new version code of the application.
 
 To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/) 
@@ -188,6 +192,58 @@ var res = await sdk.TerminalApplications.DeleteAsync(terminalApplicationID: "123
 | ----------------------------------- | ----------------------------------- | ----------------------------------- |
 | Moov.Sdk.Models.Errors.GenericError | 400, 409                            | application/json                    |
 | Moov.Sdk.Models.Errors.APIException | 4XX, 5XX                            | \*/\*                               |
+
+## AddSigningDigests
+
+Add signing digests to an Android terminal application.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
+you'll need to specify the `/terminal-applications.write` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="addTerminalApplicationSigningDigests" method="post" path="/terminal-applications/{terminalApplicationID}/sha256-digests" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+using System.Collections.Generic;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.TerminalApplications.AddSigningDigestsAsync(
+    terminalApplicationID: "12345678-1234-1234-1234-123456789012",
+    body: new AddTerminalApplicationSigningDigests() {
+        Sha256Digests = new List<string>() {
+            "<value 1>",
+            "<value 2>",
+        },
+    }
+);
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                                                               | Type                                                                                                    | Required                                                                                                | Description                                                                                             | Example                                                                                                 |
+| ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| `TerminalApplicationID`                                                                                 | *string*                                                                                                | :heavy_check_mark:                                                                                      | N/A                                                                                                     | 12345678-1234-1234-1234-123456789012                                                                    |
+| `Body`                                                                                                  | [AddTerminalApplicationSigningDigests](../../Models/Components/AddTerminalApplicationSigningDigests.md) | :heavy_check_mark:                                                                                      | N/A                                                                                                     |                                                                                                         |
+
+### Response
+
+**[AddTerminalApplicationSigningDigestsResponse](../../Models/Requests/AddTerminalApplicationSigningDigestsResponse.md)**
+
+### Errors
+
+| Error Type                                      | Status Code                                     | Content Type                                    |
+| ----------------------------------------------- | ----------------------------------------------- | ----------------------------------------------- |
+| Moov.Sdk.Models.Errors.GenericError             | 400, 409                                        | application/json                                |
+| Moov.Sdk.Models.Errors.TerminalApplicationError | 422                                             | application/json                                |
+| Moov.Sdk.Models.Errors.APIException             | 4XX, 5XX                                        | \*/\*                                           |
 
 ## CreateVersion
 

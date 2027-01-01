@@ -56,6 +56,10 @@ namespace Moov.Sdk.Models.Components
         InvoiceUpdated,
         [JsonProperty("networkID.updated")]
         NetworkIDUpdated,
+        [JsonProperty("paymentLink.created")]
+        PaymentLinkCreated,
+        [JsonProperty("paymentLink.updated")]
+        PaymentLinkUpdated,
         [JsonProperty("paymentMethod.enabled")]
         PaymentMethodEnabled,
         [JsonProperty("paymentMethod.disabled")]

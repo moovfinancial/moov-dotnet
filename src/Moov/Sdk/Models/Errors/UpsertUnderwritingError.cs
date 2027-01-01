@@ -17,21 +17,33 @@ namespace Moov.Sdk.Models.Errors
 
     public class UpsertUnderwritingErrorPayload
     {
+        /// <summary>
+        /// Error message for `geographicReach`.
+        /// </summary>
         [JsonProperty("geographicReach")]
         public string? GeographicReach { get; set; }
 
+        /// <summary>
+        /// Error message for `businessPresence`.
+        /// </summary>
         [JsonProperty("businessPresence")]
         public string? BusinessPresence { get; set; }
 
         [JsonProperty("pendingLitigation")]
         public string? PendingLitigation { get; set; }
 
+        /// <summary>
+        /// Validation errors for `volumeShareByCustomerType`.
+        /// </summary>
         [JsonProperty("volumeShareByCustomerType")]
         public VolumeShareByCustomerTypeError? VolumeShareByCustomerType { get; set; }
 
         [JsonProperty("collectFunds")]
         public CollectFundsError? CollectFunds { get; set; }
 
+        /// <summary>
+        /// Validation errors for `moneyTransfer`.
+        /// </summary>
         [JsonProperty("moneyTransfer")]
         public MoneyTransferError? MoneyTransfer { get; set; }
 
@@ -53,12 +65,21 @@ namespace Moov.Sdk.Models.Errors
         [JsonProperty("maxTransactionSize")]
         public string? MaxTransactionSize { get; set; }
 
+        /// <summary>
+        /// Validation errors for `volumeByCustomerType`.
+        /// </summary>
         [JsonProperty("volumeByCustomerType")]
         public VolumeByCustomerTypeError? VolumeByCustomerType { get; set; }
 
+        /// <summary>
+        /// Validation errors for `cardVolumeDistribution`.
+        /// </summary>
         [JsonProperty("cardVolumeDistribution")]
         public CardVolumeDistributionError? CardVolumeDistribution { get; set; }
 
+        /// <summary>
+        /// Validation errors for `fulfillment`.
+        /// </summary>
         [JsonProperty("fulfillment")]
         public FulfillmentDetailsError? Fulfillment { get; set; }
 
