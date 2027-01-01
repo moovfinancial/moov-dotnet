@@ -55,8 +55,8 @@ namespace Moov.Sdk
         /// you'll need to specify the `/accounts/{accountID}/transfers.read` scope.
         /// </summary>
         /// <param name="accountID">The merchant account ID.</param>
-        /// <param name="skip">Description not available.</param>
-        /// <param name="count">Page size. When omitted, the server defaults to `200`.</param>
+        /// <param name="skip">The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.</param>
+        /// <param name="count">Maximum number of results to return per page. When omitted, the server defaults to `200`.</param>
         /// <param name="types">A comma-separated list of payment link types to filter results.</param>
         /// <param name="cancellationToken">An optional cancellation token to signal when the operation should be aborted.</param>
         /// <returns>An awaitable task that returns a <see cref="ListPaymentLinksResponse"/> response envelope when completed.</returns>
@@ -376,8 +376,8 @@ namespace Moov.Sdk
         /// you'll need to specify the `/accounts/{accountID}/transfers.read` scope.
         /// </summary>
         /// <param name="accountID">The merchant account ID.</param>
-        /// <param name="skip">Description not available.</param>
-        /// <param name="count">Page size. When omitted, the server defaults to `200`.</param>
+        /// <param name="skip">The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.</param>
+        /// <param name="count">Maximum number of results to return per page. When omitted, the server defaults to `200`.</param>
         /// <param name="types">A comma-separated list of payment link types to filter results.</param>
         /// <param name="cancellationToken">An optional cancellation token to signal when the operation should be aborted.</param>
         /// <returns>An awaitable task that returns a <see cref="ListPaymentLinksResponse"/> response envelope when completed.</returns>

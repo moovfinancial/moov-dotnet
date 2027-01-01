@@ -1,5 +1,7 @@
 # BillableFee
 
+A usage-based fee charged when a specific billable event occurs.
+
 
 ## Fields
 

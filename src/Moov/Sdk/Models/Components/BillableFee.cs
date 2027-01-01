@@ -14,6 +14,9 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
     using System.Collections.Generic;
 
+    /// <summary>
+    /// A usage-based fee charged when a specific billable event occurs.
+    /// </summary>
     public class BillableFee
     {
         /// <summary>
