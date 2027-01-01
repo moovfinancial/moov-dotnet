@@ -42,6 +42,7 @@ var sdk = new MoovClient(security: new Security() {
 });
 
 OnboardingInviteRequest req = new OnboardingInviteRequest() {
+    TermsOfServiceURL = "https://example.com/terms-of-service",
     Scopes = new List<ApplicationScope>() {
         ApplicationScope.AccountsRead,
     },

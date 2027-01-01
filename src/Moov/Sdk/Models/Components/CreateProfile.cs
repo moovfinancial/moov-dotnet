@@ -18,6 +18,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("individual")]
         public CreateIndividualProfile? Individual { get; set; }
 
+        /// <summary>
+        /// Note - Sole proprietors need to be onboarded as business accounts.
+        /// </summary>
         [JsonProperty("business")]
         public CreateBusinessProfile? Business { get; set; }
     }

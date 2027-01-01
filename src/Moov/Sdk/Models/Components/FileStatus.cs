@@ -13,9 +13,6 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
     using System;
 
-    /// <summary>
-    /// The file's status.
-    /// </summary>
     public enum FileStatus
     {
         [JsonProperty("pending")]
