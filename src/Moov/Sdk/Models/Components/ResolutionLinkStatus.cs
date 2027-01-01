@@ -13,9 +13,6 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
     using System;
 
-    /// <summary>
-    /// The status of a resolution link.
-    /// </summary>
     public enum ResolutionLinkStatus
     {
         [JsonProperty("active")]

@@ -789,3 +789,13 @@ Based on:
 - [csharp v26.10.2] .
 ### Releases
 - [NuGet v26.10.2] https://www.nuget.org/packages/Moov.Sdk/26.10.2 - .
+
+## 2027-01-01 14:56:07
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.8 (2.973.9) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [csharp v26.10.3] .
+### Releases
+- [NuGet v26.10.3] https://www.nuget.org/packages/Moov.Sdk/26.10.3 - .

@@ -1,5 +1,7 @@
 # BusinessPresence
 
+How the business operates and interacts with its customers.
+
 ## Example Usage
 
 ```csharp

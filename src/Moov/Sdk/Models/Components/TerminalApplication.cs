@@ -49,7 +49,11 @@ namespace Moov.Sdk.Models.Components
         public string? PackageName { get; set; }
 
         /// <summary>
-        /// A cryptographic hash of the signing key for the application. Will be returned if platform is `android`.
+        /// For Android, this field returns the original SHA-256 fingerprint as stored.<br/>
+        /// <br/>
+        /// Register every SHA-256 fingerprint that Play Console lists for the Play app signing key certificate. Do not register the upload key fingerprint, SHA-1 fingerprints, or fingerprints from local or debug keys (for example, those shown by `keytool -list`, `./gradlew signingReport`, or a debug keystore).<br/>
+        /// <br/>
+        /// From v2027.01 onward, Android responses also include `sha256Digests` with all digests and their registration statuses. In v2027.01 and later, use `sha256Digests`.
         /// </summary>
         [JsonProperty("sha256Digest")]
         public string? Sha256Digest { get; set; }

@@ -15,24 +15,42 @@ namespace Moov.Sdk.Models.Components
 
     public class UpsertUnderwriting
     {
+        /// <summary>
+        /// Where the business's customers are located.
+        /// </summary>
         [JsonProperty("geographicReach")]
         public GeographicReach? GeographicReach { get; set; }
 
+        /// <summary>
+        /// How the business operates and interacts with its customers.
+        /// </summary>
         [JsonProperty("businessPresence")]
         public BusinessPresence? BusinessPresence { get; set; }
 
         [JsonProperty("pendingLitigation")]
         public PendingLitigation? PendingLitigation { get; set; }
 
+        /// <summary>
+        /// The percentage of transactions by customer type. The percentages should total 100.
+        /// </summary>
         [JsonProperty("volumeShareByCustomerType")]
         public VolumeShareByCustomerType? VolumeShareByCustomerType { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the collect-funds capabilities, grouped by payment method.
+        /// </summary>
         [JsonProperty("collectFunds")]
         public CollectFunds? CollectFunds { get; set; }
 
+        /// <summary>
+        /// Underwriting details for the `money-transfer.push-to-card` and `money-transfer.pull-from-card` capabilities.
+        /// </summary>
         [JsonProperty("moneyTransfer")]
         public MoneyTransfer? MoneyTransfer { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the send-funds capabilities, grouped by payment method.
+        /// </summary>
         [JsonProperty("sendFunds")]
         public SendFunds? SendFunds { get; set; }
 

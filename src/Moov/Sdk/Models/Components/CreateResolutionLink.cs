@@ -19,7 +19,7 @@ namespace Moov.Sdk.Models.Components
     public class CreateResolutionLink
     {
         /// <summary>
-        /// The recipient contact information for the resolution link.
+        /// Contact information for the recipient of a resolution link. Provide either `email` or `phone`, but not both.
         /// </summary>
         [JsonProperty("recipient")]
         public ResolutionLinkRecipient Recipient { get; set; } = default!;

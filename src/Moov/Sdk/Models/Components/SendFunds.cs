@@ -13,20 +13,38 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Underwriting data for the send-funds capabilities, grouped by payment method.
+    /// </summary>
     public class SendFunds
     {
+        /// <summary>
+        /// Underwriting data for the `send-funds.ach` capability.
+        /// </summary>
         [JsonProperty("ach")]
         public SendFundsAch? Ach { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the `send-funds.push-to-card` capability.
+        /// </summary>
         [JsonProperty("pushToCard")]
         public SendFundsPushToCard? PushToCard { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the `send-funds.rtp` capability.
+        /// </summary>
         [JsonProperty("rtp")]
         public SendFundsRtp? Rtp { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the `send-funds.instant-bank` capability.
+        /// </summary>
         [JsonProperty("instantBank")]
         public SendFundsInstantBank? InstantBank { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the `send-funds.wire` capability.
+        /// </summary>
         [JsonProperty("wire")]
         public SendFundsWire? Wire { get; set; }
     }
