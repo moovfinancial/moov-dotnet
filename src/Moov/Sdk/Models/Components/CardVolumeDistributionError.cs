@@ -12,17 +12,32 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Validation errors for `cardVolumeDistribution`.
+    /// </summary>
     public class CardVolumeDistributionError
     {
+        /// <summary>
+        /// Error message for `ecommercePercentage`.
+        /// </summary>
         [JsonProperty("ecommercePercentage")]
         public string? EcommercePercentage { get; set; }
 
+        /// <summary>
+        /// Error message for `cardPresentPercentage`.
+        /// </summary>
         [JsonProperty("cardPresentPercentage")]
         public string? CardPresentPercentage { get; set; }
 
+        /// <summary>
+        /// Error message for `mailOrPhonePercentage`.
+        /// </summary>
         [JsonProperty("mailOrPhonePercentage")]
         public string? MailOrPhonePercentage { get; set; }
 
+        /// <summary>
+        /// Error message for `debtRepaymentPercentage`.
+        /// </summary>
         [JsonProperty("debtRepaymentPercentage")]
         public string? DebtRepaymentPercentage { get; set; }
     }

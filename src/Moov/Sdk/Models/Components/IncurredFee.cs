@@ -44,6 +44,12 @@ namespace Moov.Sdk.Models.Components
         public DateTime? CreatedOn { get; set; }
 
         /// <summary>
+        /// The date and time the fee was billed. Determines which statement includes the fee. Statement periods start and end in Central Time (America/Chicago). Omitted until the fee is billed.
+        /// </summary>
+        [JsonProperty("billedOn")]
+        public DateTime? BilledOn { get; set; }
+
+        /// <summary>
         /// Name of the fee.
         /// </summary>
         [JsonProperty("feeName")]

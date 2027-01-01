@@ -13,6 +13,9 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// A government ID, such as an SSN or ITIN.
+    /// </summary>
     public class UpdateRepresentativeGovernmentID
     {
         /// <summary>
