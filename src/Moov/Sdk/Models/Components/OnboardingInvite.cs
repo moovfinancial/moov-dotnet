@@ -36,7 +36,7 @@ namespace Moov.Sdk.Models.Components
         public string? ReturnURL { get; set; }
 
         /// <summary>
-        /// The terms of service URL set by the inviter.
+        /// Your terms of service URL.
         /// </summary>
         [JsonProperty("termsOfServiceURL")]
         public string? TermsOfServiceURL { get; set; }
@@ -74,6 +74,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("redeemedAccountID")]
         public string? RedeemedAccountID { get; set; }
 
+        /// <summary>
+        /// Account details used to prefill the onboarding form for the invitee, as set by the inviter.
+        /// </summary>
         [JsonProperty("prefill")]
         public CreateAccount? Prefill { get; set; }
 

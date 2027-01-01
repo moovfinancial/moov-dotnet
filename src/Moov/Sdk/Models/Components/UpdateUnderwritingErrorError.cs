@@ -24,12 +24,21 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("maxTransactionSize")]
         public string? MaxTransactionSize { get; set; }
 
+        /// <summary>
+        /// Validation errors for `volumeByCustomerType`.
+        /// </summary>
         [JsonProperty("volumeByCustomerType")]
         public VolumeByCustomerTypeError? VolumeByCustomerType { get; set; }
 
+        /// <summary>
+        /// Validation errors for `cardVolumeDistribution`.
+        /// </summary>
         [JsonProperty("cardVolumeDistribution")]
         public CardVolumeDistributionError? CardVolumeDistribution { get; set; }
 
+        /// <summary>
+        /// Validation errors for `fulfillment`.
+        /// </summary>
         [JsonProperty("fulfillment")]
         public FulfillmentDetailsError? Fulfillment { get; set; }
     }

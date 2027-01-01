@@ -35,6 +35,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("accountType")]
         public AccountType AccountType { get; set; } = default!;
 
+        /// <summary>
+        /// The account's display name, generated from its profile.
+        /// </summary>
         [JsonProperty("displayName")]
         public string DisplayName { get; set; } = default!;
 
