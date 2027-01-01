@@ -19,12 +19,21 @@ namespace Moov.Sdk.Models.Components
     /// </summary>
     public class Underwriting
     {
+        /// <summary>
+        /// The average transaction amount, in whole US dollars.
+        /// </summary>
         [JsonProperty("averageTransactionSize")]
         public long? AverageTransactionSize { get; set; }
 
+        /// <summary>
+        /// The largest single transaction amount, in whole US dollars.
+        /// </summary>
         [JsonProperty("maxTransactionSize")]
         public long? MaxTransactionSize { get; set; }
 
+        /// <summary>
+        /// The average total transaction volume per month, in whole US dollars.
+        /// </summary>
         [JsonProperty("averageMonthlyTransactionVolume")]
         public long? AverageMonthlyTransactionVolume { get; set; }
 
@@ -32,33 +41,60 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("status")]
         public UnderwritingStatus? Status { get; set; }
 
+        /// <summary>
+        /// The percentage of transactions by customer type. Should total 100.
+        /// </summary>
         [JsonProperty("volumeByCustomerType")]
         public VolumeByCustomerType? VolumeByCustomerType { get; set; }
 
+        /// <summary>
+        /// Describes the distribution of card transactions by payment type. Should total 100.
+        /// </summary>
         [JsonProperty("cardVolumeDistribution")]
         public CardVolumeDistribution? CardVolumeDistribution { get; set; }
 
+        /// <summary>
+        /// Details about how the business fulfills orders.
+        /// </summary>
         [JsonProperty("fulfillment")]
         public FulfillmentDetails? Fulfillment { get; set; }
 
+        /// <summary>
+        /// Where the business's customers are located.
+        /// </summary>
         [JsonProperty("geographicReach")]
         public GeographicReach? GeographicReach { get; set; }
 
+        /// <summary>
+        /// How the business operates and interacts with its customers.
+        /// </summary>
         [JsonProperty("businessPresence")]
         public BusinessPresence? BusinessPresence { get; set; }
 
         [JsonProperty("pendingLitigation")]
         public PendingLitigation? PendingLitigation { get; set; }
 
+        /// <summary>
+        /// The percentage of transactions by customer type. The percentages should total 100.
+        /// </summary>
         [JsonProperty("volumeShareByCustomerType")]
         public VolumeShareByCustomerType? VolumeShareByCustomerType { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the collect-funds capabilities, grouped by payment method.
+        /// </summary>
         [JsonProperty("collectFunds")]
         public CollectFunds? CollectFunds { get; set; }
 
+        /// <summary>
+        /// Underwriting details for the `money-transfer.push-to-card` and `money-transfer.pull-from-card` capabilities.
+        /// </summary>
         [JsonProperty("moneyTransfer")]
         public MoneyTransfer? MoneyTransfer { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the send-funds capabilities, grouped by payment method.
+        /// </summary>
         [JsonProperty("sendFunds")]
         public SendFunds? SendFunds { get; set; }
     }

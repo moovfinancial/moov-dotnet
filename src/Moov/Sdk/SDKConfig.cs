@@ -49,7 +49,7 @@ namespace Moov.Sdk
             Client = client ?? (createDefaultClient ? new MoovClientHttpClient() : null!);
             ServerUrl = "";
             ServerIndex = 0;
-            UserAgent = "speakeasy-sdk/csharp 25.9.9 2.973.3 v2025.07.00 Moov.Sdk";
+            UserAgent = "speakeasy-sdk/csharp 25.9.10 2.973.9 v2025.07.00 Moov.Sdk";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;
