@@ -24,6 +24,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("cardPayment")]
         public CardPaymentSettings? CardPayment { get; set; }
 
+        /// <summary>
+        /// User provided settings to manage ACH payments.
+        /// </summary>
         [JsonProperty("achPayment")]
         public ACHPaymentSettings? AchPayment { get; set; }
     }

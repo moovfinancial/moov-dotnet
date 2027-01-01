@@ -30,7 +30,7 @@ namespace Moov.Sdk.Models.Components
         public string DisplayName { get; set; } = default!;
 
         /// <summary>
-        /// Category slug.
+        /// Identifier for the broader category the industry belongs to.
         /// </summary>
         [JsonProperty("category")]
         public string Category { get; set; } = default!;

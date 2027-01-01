@@ -13,8 +13,14 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Underwriting data for the `send-funds.rtp` capability.
+    /// </summary>
     public class SendFundsRtp
     {
+        /// <summary>
+        /// Estimated transaction activity for sending funds through RTP.
+        /// </summary>
         [JsonProperty("estimatedActivity")]
         public EstimatedActivity? EstimatedActivity { get; set; }
     }

@@ -12,14 +12,26 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// The percentage of transactions by customer type. The percentages should total 100.
+    /// </summary>
     public class VolumeShareByCustomerType
     {
+        /// <summary>
+        /// Percentage of transactions with business customers (B2B). Minimum value is 0, maximum is 100.
+        /// </summary>
         [JsonProperty("business")]
         public int? Business { get; set; }
 
+        /// <summary>
+        /// Percentage of transactions with consumers (B2C). Minimum value is 0, maximum is 100.
+        /// </summary>
         [JsonProperty("consumer")]
         public int? Consumer { get; set; }
 
+        /// <summary>
+        /// Percentage of transactions that are person-to-person (P2P). Minimum value is 0, maximum is 100.
+        /// </summary>
         [JsonProperty("p2p")]
         public int? P2p { get; set; }
     }
