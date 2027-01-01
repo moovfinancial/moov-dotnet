@@ -1,5 +1,7 @@
 # GeographicReach
 
+Where the business's customers are located.
+
 ## Example Usage
 
 ```csharp
