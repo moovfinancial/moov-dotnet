@@ -12,11 +12,20 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Validation errors for `fulfillment`.
+    /// </summary>
     public class FulfillmentDetailsError
     {
+        /// <summary>
+        /// Error message for `shipmentDurationDays`.
+        /// </summary>
         [JsonProperty("shipmentDurationDays")]
         public string? ShipmentDurationDays { get; set; }
 
+        /// <summary>
+        /// Error message for `returnPolicy`.
+        /// </summary>
         [JsonProperty("returnPolicy")]
         public string? ReturnPolicy { get; set; }
     }

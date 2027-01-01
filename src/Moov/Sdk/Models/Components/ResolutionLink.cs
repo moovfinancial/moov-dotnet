@@ -50,7 +50,7 @@ namespace Moov.Sdk.Models.Components
         public string Url { get; set; } = default!;
 
         /// <summary>
-        /// The current status of the resolution link.
+        /// The status of a resolution link.
         /// </summary>
         [JsonProperty("status")]
         public ResolutionLinkStatus Status { get; set; } = default!;

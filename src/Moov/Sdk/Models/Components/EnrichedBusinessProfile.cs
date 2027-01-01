@@ -24,6 +24,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("industryCodes")]
         public EnrichedIndustryCodes? IndustryCodes { get; set; }
 
+        /// <summary>
+        /// The legal name under which the entity is registered.
+        /// </summary>
         [JsonProperty("legalBusinessName")]
         public string? LegalBusinessName { get; set; }
 

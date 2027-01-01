@@ -9,4 +9,4 @@ Issued cards are funded from the account's card-issuing wallet before they can b
 
 | Field                                                             | Type                                                              | Required                                                          | Description                                                       |
 | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- |
-| `EstimatedActivity`                                               | [EstimatedActivity](../../Models/Components/EstimatedActivity.md) | :heavy_minus_sign:                                                | N/A                                                               |
+| `EstimatedActivity`                                               | [EstimatedActivity](../../Models/Components/EstimatedActivity.md) | :heavy_minus_sign:                                                | Estimated transaction activity for spending on issued cards.      |
