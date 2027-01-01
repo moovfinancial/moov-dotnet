@@ -47,6 +47,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("requirements")]
         public CapabilityRequirement? Requirements { get; set; }
 
+        /// <summary>
+        /// The reason the capability was disabled. Present when `status` is `disabled`.
+        /// </summary>
         [JsonProperty("disabledReason")]
         public string? DisabledReason { get; set; }
 

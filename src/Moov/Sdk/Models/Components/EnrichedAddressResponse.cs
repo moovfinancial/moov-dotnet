@@ -16,6 +16,9 @@ namespace Moov.Sdk.Models.Components
 
     public class EnrichedAddressResponse
     {
+        /// <summary>
+        /// A list of addresses that match the search criteria.
+        /// </summary>
         [JsonProperty("suggestions")]
         public List<AddressSuggestion> Suggestions { get; set; } = default!;
     }

@@ -13,23 +13,38 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Underwriting data for the `collect-funds.card-payments` capability.
+    /// </summary>
     public class CollectFundsCardPayments
     {
         /// <summary>
-        /// Describes the distribution of card transactions by payment method.
+        /// How the business's card transactions are split across in-person, mail or phone, and online payments. The percentages must total 100.
         /// </summary>
         [JsonProperty("cardAcceptanceMethods")]
         public CardAcceptanceMethods? CardAcceptanceMethods { get; set; }
 
+        /// <summary>
+        /// Whether the business currently accepts card payments.
+        /// </summary>
         [JsonProperty("currentlyAcceptsCards")]
         public bool? CurrentlyAcceptsCards { get; set; }
 
+        /// <summary>
+        /// Estimated transaction activity for accepting card payments.
+        /// </summary>
         [JsonProperty("estimatedActivity")]
         public EstimatedActivity? EstimatedActivity { get; set; }
 
+        /// <summary>
+        /// How and when customers receive what they purchase. May be required when `cardAcceptanceMethods.inPersonPercentage` is less than 80.
+        /// </summary>
         [JsonProperty("fulfillment")]
         public Fulfillment? Fulfillment { get; set; }
 
+        /// <summary>
+        /// The business's refund policy. May be required when `cardAcceptanceMethods.inPersonPercentage` is less than 80.
+        /// </summary>
         [JsonProperty("refundPolicy")]
         public RefundPolicy? RefundPolicy { get; set; }
     }
