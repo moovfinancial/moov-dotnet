@@ -31,6 +31,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("metadata")]
         public Dictionary<string, string>? Metadata { get; set; }
 
+        /// <summary>
+        /// Terms of service acceptance is required for every Moov account that uses wallets, send-funds or collect-funds capabilities.
+        /// </summary>
         [JsonProperty("termsOfService")]
         public TermsOfServicePayload? TermsOfService { get; set; }
 

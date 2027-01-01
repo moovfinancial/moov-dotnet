@@ -1,5 +1,7 @@
 # GovernmentID
 
+A government ID, such as an SSN or ITIN.
+
 
 ## Fields
 
