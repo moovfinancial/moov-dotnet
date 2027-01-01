@@ -1,7 +1,5 @@
 # FileStatus
 
-The file's status.
-
 ## Example Usage
 
 ```csharp

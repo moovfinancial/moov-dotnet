@@ -16,7 +16,7 @@ namespace Moov.Sdk.Models.Components
     {
         /// <summary>
         /// A unique identifier for a fee plan: the pricing terms, such as flat-rate or cost-plus, that an account <br/>
-        /// is charged under its fee plan agreement. Use GET /accounts/{accountID}/fee-plans to list the fee plans <br/>
+        /// is charged under its fee plan agreement. Use <a href="https://docs.moov.io/api/moov-accounts/billing/list-plans/">GET /accounts/{accountID}/fee-plans</a> to list the fee plans <br/>
         /// available to assign to a given account.
         /// </summary>
         [JsonProperty("planID")]

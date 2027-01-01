@@ -12,17 +12,32 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Describes the distribution of card transactions by payment type. Should total 100.
+    /// </summary>
     public class CardVolumeDistribution
     {
+        /// <summary>
+        /// Percentage of card transactions that are online (e-commerce) payments. Minimum value is 0, maximum is 100.
+        /// </summary>
         [JsonProperty("ecommercePercentage")]
         public int EcommercePercentage { get; set; } = default!;
 
+        /// <summary>
+        /// Percentage of card transactions that are in-person payments with the card present. Minimum value is 0, maximum is 100.
+        /// </summary>
         [JsonProperty("cardPresentPercentage")]
         public int CardPresentPercentage { get; set; } = default!;
 
+        /// <summary>
+        /// Percentage of card transactions that are mail or phone payments. Minimum value is 0, maximum is 100.
+        /// </summary>
         [JsonProperty("mailOrPhonePercentage")]
         public int MailOrPhonePercentage { get; set; } = default!;
 
+        /// <summary>
+        /// Percentage of card transactions that are debt repayments. Minimum value is 0, maximum is 100.
+        /// </summary>
         [JsonProperty("debtRepaymentPercentage")]
         public int DebtRepaymentPercentage { get; set; } = default!;
     }

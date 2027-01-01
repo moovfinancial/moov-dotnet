@@ -41,9 +41,6 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("cardAcquiringModel")]
         public CardAcquiringModel CardAcquiringModel { get; set; } = default!;
 
-        /// <summary>
-        /// Additional usage-based fees for this plan.
-        /// </summary>
         [JsonProperty("billableFees")]
         public List<BillableFee> BillableFees { get; set; } = default!;
 
