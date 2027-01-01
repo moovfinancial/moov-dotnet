@@ -689,3 +689,13 @@ Based on:
 - [csharp v25.9.9] .
 ### Releases
 - [NuGet v25.9.9] https://www.nuget.org/packages/Moov.Sdk/25.9.9 - .
+
+## 2027-01-01 14:55:38
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.8 (2.973.9) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [csharp v25.9.10] .
+### Releases
+- [NuGet v25.9.10] https://www.nuget.org/packages/Moov.Sdk/25.9.10 - .

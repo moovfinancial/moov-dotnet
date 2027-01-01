@@ -33,6 +33,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("birthDate")]
         public BirthDateUpdate? BirthDate { get; set; }
 
+        /// <summary>
+        /// A government ID, such as an SSN or ITIN.
+        /// </summary>
         [JsonProperty("governmentID")]
         public GovernmentID? GovernmentID { get; set; }
     }

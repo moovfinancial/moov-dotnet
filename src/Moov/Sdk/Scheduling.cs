@@ -55,8 +55,8 @@ namespace Moov.Sdk
         /// you'll need to specify the `/accounts/{accountID}/transfers.read` scope.
         /// </summary>
         /// <param name="accountID">Description not available.</param>
-        /// <param name="skip">Description not available.</param>
-        /// <param name="count">Page size. When omitted, the server defaults to `200`.</param>
+        /// <param name="skip">The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.</param>
+        /// <param name="count">Maximum number of results to return per page. When omitted, the server defaults to `200`.</param>
         /// <param name="hydrate">A <see cref="Hydrate"/> parameter.</param>
         /// <param name="cancellationToken">An optional cancellation token to signal when the operation should be aborted.</param>
         /// <returns>An awaitable task that returns a <see cref="ListSchedulesResponse"/> response envelope when completed.</returns>
@@ -384,8 +384,8 @@ namespace Moov.Sdk
         /// you'll need to specify the `/accounts/{accountID}/transfers.read` scope.
         /// </summary>
         /// <param name="accountID">Description not available.</param>
-        /// <param name="skip">Description not available.</param>
-        /// <param name="count">Page size. When omitted, the server defaults to `200`.</param>
+        /// <param name="skip">The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.</param>
+        /// <param name="count">Maximum number of results to return per page. When omitted, the server defaults to `200`.</param>
         /// <param name="hydrate">A <see cref="Hydrate"/> parameter.</param>
         /// <param name="cancellationToken">An optional cancellation token to signal when the operation should be aborted.</param>
         /// <returns>An awaitable task that returns a <see cref="ListSchedulesResponse"/> response envelope when completed.</returns>

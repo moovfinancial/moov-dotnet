@@ -13,8 +13,14 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Underwriting data for the `send-funds.push-to-card` capability.
+    /// </summary>
     public class SendFundsPushToCard
     {
+        /// <summary>
+        /// Estimated transaction activity for sending funds through push-to-card transfers.
+        /// </summary>
         [JsonProperty("estimatedActivity")]
         public EstimatedActivity? EstimatedActivity { get; set; }
     }

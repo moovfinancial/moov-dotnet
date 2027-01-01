@@ -13,8 +13,14 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Underwriting data for the `collect-funds.ach` capability.
+    /// </summary>
     public class CollectFundsAch
     {
+        /// <summary>
+        /// Estimated transaction activity for collecting funds through ACH.
+        /// </summary>
         [JsonProperty("estimatedActivity")]
         public EstimatedActivity? EstimatedActivity { get; set; }
     }
