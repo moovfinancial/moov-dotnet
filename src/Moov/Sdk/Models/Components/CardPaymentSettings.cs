@@ -18,7 +18,7 @@ namespace Moov.Sdk.Models.Components
     public class CardPaymentSettings
     {
         /// <summary>
-        /// The description that shows up on credit card transactions. This will default to the accounts display name on account creation.
+        /// The description that shows up on credit card transactions. This will default to the account's display name on account creation. If `displayName` is longer than 22 characters, it will be truncated.
         /// </summary>
         [JsonProperty("statementDescriptor")]
         public string? StatementDescriptor { get; set; }

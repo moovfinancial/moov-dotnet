@@ -78,11 +78,14 @@ namespace Moov.Sdk.Models.Requests
         [SpeakeasyMetadata("queryParam:style=form,explode=false,name=capabilityStatus")]
         public CapabilityStatus? CapabilityStatus { get; set; }
 
+        /// <summary>
+        /// The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`.
+        /// </summary>
         [SpeakeasyMetadata("queryParam:style=form,explode=false,name=skip")]
         public long? Skip { get; set; }
 
         /// <summary>
-        /// Page size. When omitted, the server defaults to `200`.
+        /// Maximum number of results to return per page. When omitted, the server defaults to `200`.
         /// </summary>
         [SpeakeasyMetadata("queryParam:style=form,explode=false,name=count")]
         public long? Count { get; set; }

@@ -13,17 +13,32 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Details about how the business fulfills orders.
+    /// </summary>
     public class FulfillmentDetails
     {
+        /// <summary>
+        /// Whether the business sells physical goods.
+        /// </summary>
         [JsonProperty("hasPhysicalGoods")]
         public bool HasPhysicalGoods { get; set; } = default!;
 
+        /// <summary>
+        /// Whether the business ships products to its customers.
+        /// </summary>
         [JsonProperty("isShippingProduct")]
         public bool IsShippingProduct { get; set; } = default!;
 
+        /// <summary>
+        /// The typical number of days it takes to ship an order.
+        /// </summary>
         [JsonProperty("shipmentDurationDays")]
         public long ShipmentDurationDays { get; set; } = default!;
 
+        /// <summary>
+        /// The business's return policy.
+        /// </summary>
         [JsonProperty("returnPolicy")]
         public ReturnPolicyType ReturnPolicy { get; set; } = default!;
     }

@@ -15,6 +15,9 @@ namespace Moov.Sdk.Models.Components
 
     public class MoneyTransferPullFromCard
     {
+        /// <summary>
+        /// Estimated transaction activity for pull-from-card transfers.
+        /// </summary>
         [JsonProperty("estimatedActivity")]
         public EstimatedActivity? EstimatedActivity { get; set; }
     }

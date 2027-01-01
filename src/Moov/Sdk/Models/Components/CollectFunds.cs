@@ -13,11 +13,20 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Underwriting data for the collect-funds capabilities, grouped by payment method.
+    /// </summary>
     public class CollectFunds
     {
+        /// <summary>
+        /// Underwriting data for the `collect-funds.ach` capability.
+        /// </summary>
         [JsonProperty("ach")]
         public CollectFundsAch? Ach { get; set; }
 
+        /// <summary>
+        /// Underwriting data for the `collect-funds.card-payments` capability.
+        /// </summary>
         [JsonProperty("cardPayments")]
         public CollectFundsCardPayments? CardPayments { get; set; }
     }
