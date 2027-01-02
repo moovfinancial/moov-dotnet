@@ -1,0 +1,22 @@
+# RTAAuthorizationNotification
+
+A message about a card authorization that doesn't need a decision: a reversal,
+a clearing, network advice, or an expiry. Exactly one of `reversal`,
+`clearing`, `advice`, or `expiry` is present, matching the envelope's `type`.
+Each message is delivered to the integrator at least once, so use the
+envelope's `messageID` to ignore duplicates.
+
+
+## Fields
+
+| Field                                                                                     | Type                                                                                      | Required                                                                                  | Description                                                                               |
+| ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
+| `Envelope`                                                                                | [RTAEnvelope](../../Models/Components/RTAEnvelope.md)                                     | :heavy_check_mark:                                                                        | Identifying details included with every real-time authorization (RTA) message.            |
+| `Amounts`                                                                                 | [RTAAmounts](../../Models/Components/RTAAmounts.md)                                       | :heavy_minus_sign:                                                                        | The amounts involved in an authorization. An amount is omitted when it does not apply.    |
+| `Metadata`                                                                                | [RTAMetadata](../../Models/Components/RTAMetadata.md)                                     | :heavy_minus_sign:                                                                        | Key-value pairs the integrator has stored on each resource involved in the authorization. |
+| `NetworkTransactionID`                                                                    | *string*                                                                                  | :heavy_minus_sign:                                                                        | The card network's identifier for the transaction.                                        |
+| `TransactionType`                                                                         | [RTATransactionType](../../Models/Components/RTATransactionType.md)                       | :heavy_check_mark:                                                                        | Indicates whether the transaction is a purchase or a refund.                              |
+| `Reversal`                                                                                | [RTAReversal](../../Models/Components/RTAReversal.md)                                     | :heavy_minus_sign:                                                                        | Present when the envelope's `type` is `authorization-reversal`.                           |
+| `Clearing`                                                                                | [RTAClearing](../../Models/Components/RTAClearing.md)                                     | :heavy_minus_sign:                                                                        | Present when the envelope's `type` is `clearing` or `clearing-force-post`.                |
+| `Advice`                                                                                  | [RTAAdvice](../../Models/Components/RTAAdvice.md)                                         | :heavy_minus_sign:                                                                        | Present when the envelope's `type` is `authorization-advice`.                             |
+| `Expiry`                                                                                  | [RTAExpiry](../../Models/Components/RTAExpiry.md)                                         | :heavy_minus_sign:                                                                        | Present when the envelope's `type` is `authorization-expired`.                            |

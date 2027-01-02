@@ -13,8 +13,14 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Underwriting data for the `send-funds.instant-bank` capability.
+    /// </summary>
     public class SendFundsInstantBank
     {
+        /// <summary>
+        /// Estimated transaction activity for sending funds through instant bank payments.
+        /// </summary>
         [JsonProperty("estimatedActivity")]
         public EstimatedActivity? EstimatedActivity { get; set; }
     }

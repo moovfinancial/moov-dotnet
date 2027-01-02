@@ -26,5 +26,20 @@ namespace Moov.Sdk.Models.Components
 
         [JsonProperty("merchantData")]
         public SimulationIssuingMerchantData? MerchantData { get; set; }
+
+        /// <summary>
+        /// Address verification (AVS) data that the merchant sends with the authorization.<br/>
+        /// <br/>
+        /// When provided, at least one of `address` or `postalCode` must be set.<br/>
+        /// <br/>
+        /// Moov compares this data with the card's billing address, the account's address,<br/>
+        /// and the authorized user's address if there is one.<br/>
+        /// <br/>
+        /// The result is in `avsResult` on the corresponding authorization and its activity record.<br/>
+        /// <br/>
+        /// To get a match, send values that match one of those addresses. You cannot request a specific result directly.
+        /// </summary>
+        [JsonProperty("verificationData")]
+        public SimulationVerificationData? VerificationData { get; set; }
     }
 }

@@ -25,6 +25,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("fileName")]
         public string FileName { get; set; } = default!;
 
+        /// <summary>
+        /// The ID of the account the file belongs to.
+        /// </summary>
         [JsonProperty("accountID")]
         public string AccountID { get; set; } = default!;
 
@@ -34,18 +37,24 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("filePurpose")]
         public FilePurpose FilePurpose { get; set; } = default!;
 
-        /// <summary>
-        /// The file's status.
-        /// </summary>
         [JsonProperty("fileStatus")]
         public FileStatus FileStatus { get; set; } = default!;
 
+        /// <summary>
+        /// Additional metadata stored with the file, as a JSON-encoded string.
+        /// </summary>
         [JsonProperty("metadata")]
         public string Metadata { get; set; } = default!;
 
+        /// <summary>
+        /// The reason for the review decision on the file, such as why it was rejected.
+        /// </summary>
         [JsonProperty("decisionReason")]
         public string? DecisionReason { get; set; }
 
+        /// <summary>
+        /// The size of the file in bytes.
+        /// </summary>
         [JsonProperty("fileSizeBytes")]
         public long FileSizeBytes { get; set; } = default!;
 
