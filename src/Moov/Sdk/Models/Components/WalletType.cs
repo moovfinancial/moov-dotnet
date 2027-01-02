@@ -27,6 +27,8 @@ namespace Moov.Sdk.Models.Components
         General,
         [JsonProperty("card-issuing")]
         CardIssuing,
+        [JsonProperty("fee")]
+        Fee,
     }
 
     public static class WalletTypeExtension

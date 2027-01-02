@@ -26,6 +26,9 @@ namespace Moov.Sdk.Models.Errors
         [JsonProperty("merchantData")]
         public SimulationIssuingMerchantDataValidationError? MerchantData { get; set; }
 
+        [JsonProperty("verificationData")]
+        public SimulationVerificationDataValidationError? VerificationData { get; set; }
+
         [JsonProperty("-")]
         public HTTPMetadata HttpMeta { get; set; } = default!;
     }
@@ -46,6 +49,9 @@ namespace Moov.Sdk.Models.Errors
         [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible. Use AuthorizationSimulationValidationError.Payload.MerchantData instead.")]
         public SimulationIssuingMerchantDataValidationError? MerchantData { get; set; }
 
+        [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible. Use AuthorizationSimulationValidationError.Payload.VerificationData instead.")]
+        public SimulationVerificationDataValidationError? VerificationData { get; set; }
+
         [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible. Use AuthorizationSimulationValidationError.Payload.HttpMeta instead.")]
         public HTTPMetadata HttpMeta { get; set; } = default!;
 
@@ -62,6 +68,7 @@ namespace Moov.Sdk.Models.Errors
            IssuedCardID = payload.IssuedCardID;
            Amount = payload.Amount;
            MerchantData = payload.MerchantData;
+           VerificationData = payload.VerificationData;
            HttpMeta = payload.HttpMeta;
            #pragma warning restore CS0618
         }

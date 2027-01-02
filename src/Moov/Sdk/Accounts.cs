@@ -59,8 +59,9 @@ namespace Moov.Sdk
         /// List or search accounts to which the caller is connected.<br/>
         /// <br/>
         /// All supported query parameters are optional. If none are provided the response will include all connected accounts.<br/>
-        /// Pagination is supported via the `skip` and `count` query parameters. Searching by name and email will overlap and <br/>
-        /// return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
+        /// Pagination is supported via the `skip` and `count` query parameters. For example, `skip=200&amp;count=200` returns the second page.<br/>
+        /// <br/>
+        /// Searching by name and email will overlap and return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
         /// <br/>
         /// To access this endpoint using an <a href="https://docs.moov.io/api/authentication/access-tokens/">access token</a> you'll need <br/>
         /// to specify the `/accounts.read` scope.
@@ -150,8 +151,9 @@ namespace Moov.Sdk
         /// List or search accounts to which the caller is connected.<br/>
         /// <br/>
         /// All supported query parameters are optional. If none are provided the response will include all connected accounts.<br/>
-        /// Pagination is supported via the `skip` and `count` query parameters. Searching by name and email will overlap and <br/>
-        /// return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
+        /// Pagination is supported via the `skip` and `count` query parameters. For example, `skip=200&amp;count=200` returns the second page.<br/>
+        /// <br/>
+        /// Searching by name and email will overlap and return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
         /// <br/>
         /// To access this endpoint using an <a href="https://docs.moov.io/api/authentication/access-tokens/">access token</a> you'll need <br/>
         /// to specify the `/accounts.read` scope.
@@ -506,8 +508,9 @@ namespace Moov.Sdk
         /// List or search accounts to which the caller is connected.<br/>
         /// <br/>
         /// All supported query parameters are optional. If none are provided the response will include all connected accounts.<br/>
-        /// Pagination is supported via the `skip` and `count` query parameters. Searching by name and email will overlap and <br/>
-        /// return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
+        /// Pagination is supported via the `skip` and `count` query parameters. For example, `skip=200&amp;count=200` returns the second page.<br/>
+        /// <br/>
+        /// Searching by name and email will overlap and return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
         /// <br/>
         /// To access this endpoint using an <a href="https://docs.moov.io/api/authentication/access-tokens/">access token</a> you'll need <br/>
         /// to specify the `/accounts.read` scope.
@@ -1098,8 +1101,9 @@ namespace Moov.Sdk
         /// List or search accounts to which the caller is connected.<br/>
         /// <br/>
         /// All supported query parameters are optional. If none are provided the response will include all connected accounts.<br/>
-        /// Pagination is supported via the `skip` and `count` query parameters. Searching by name and email will overlap and <br/>
-        /// return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
+        /// Pagination is supported via the `skip` and `count` query parameters. For example, `skip=200&amp;count=200` returns the second page.<br/>
+        /// <br/>
+        /// Searching by name and email will overlap and return results based on relevance. Accounts with AccountType `guest` will not be included in the response.<br/>
         /// <br/>
         /// To access this endpoint using an <a href="https://docs.moov.io/api/authentication/access-tokens/">access token</a> you'll need <br/>
         /// to specify the `/accounts.read` scope.

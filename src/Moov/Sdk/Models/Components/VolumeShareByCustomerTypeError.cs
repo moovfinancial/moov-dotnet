@@ -12,14 +12,26 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Validation errors for `volumeShareByCustomerType`.
+    /// </summary>
     public class VolumeShareByCustomerTypeError
     {
+        /// <summary>
+        /// Error message for `business`.
+        /// </summary>
         [JsonProperty("business")]
         public string? Business { get; set; }
 
+        /// <summary>
+        /// Error message for `consumer`.
+        /// </summary>
         [JsonProperty("consumer")]
         public string? Consumer { get; set; }
 
+        /// <summary>
+        /// Error message for `p2p`.
+        /// </summary>
         [JsonProperty("p2p")]
         public string? P2p { get; set; }
     }

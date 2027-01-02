@@ -13,7 +13,7 @@ namespace Moov.Sdk.Models.Components
     using Newtonsoft.Json;
 
     /// <summary>
-    /// The entity that generated the fee.
+    /// Object indicating what generated the fee (TransferID, CardID, DisputeID, AccountID, or BankAccountID).
     /// </summary>
     public class GeneratedBy
     {

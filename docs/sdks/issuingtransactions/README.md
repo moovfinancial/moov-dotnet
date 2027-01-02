@@ -16,6 +16,26 @@ you'll need to specify the `/accounts/{accountID}/issued-cards.read` scope.
 
 To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/)
 you'll need to specify the `/accounts/{accountID}/issued-cards.write` scope.
+* [ListRTADeliveryStates](#listrtadeliverystates) - List the delivery state of each of the account's endpoints. A delivery state shows whether Moov is sending messages to the endpoint or has paused after repeated failures.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.read` scope.
+* [ListRTAMessages](#listrtamessages) - List the account's real-time authorization (RTA) messages, oldest first, with their delivery status.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.read` scope.
+* [GetRTAMessage](#getrtamessage) - Retrieve a real-time authorization (RTA) message with its delivery status.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.read` scope.
+* [ReplayRTAMessages](#replayrtamessages) - Replay real-time authorization (RTA) messages. Moov delivers them to the endpoint again with the same `messageID`.
+
+Moov may deliver a replayed message more than once, so use the `messageID` to ignore duplicates.
+
+Requires an existing configuration with `notificationsEnabled` set to `true`.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.write` scope.
 * [CreateRTASigningSecret](#creatertasigningsecret) - Generate a new primary signing secret. The previous primary secret becomes the secondary secret, and any
 earlier secondary secret is retired. The response is the only time Moov returns the secret value.
 
@@ -198,6 +218,188 @@ var res = await sdk.IssuingTransactions.UpdateRTAConfigAsync(
 | ------------------------------------- | ------------------------------------- | ------------------------------------- |
 | Moov.Sdk.Models.Errors.GenericError   | 400, 409                              | application/json                      |
 | Moov.Sdk.Models.Errors.RTAConfigError | 422                                   | application/json                      |
+| Moov.Sdk.Models.Errors.APIException   | 4XX, 5XX                              | \*/\*                                 |
+
+## ListRTADeliveryStates
+
+List the delivery state of each of the account's endpoints. A delivery state shows whether Moov is sending messages to the endpoint or has paused after repeated failures.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.read` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="listRTADeliveryStates" method="get" path="/issuing/real-time-authorization/{accountID}/delivery-states" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.ListRTADeliveryStatesAsync(accountID: "<id>");
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+
+### Response
+
+**[ListRTADeliveryStatesResponse](../../Models/Requests/ListRTADeliveryStatesResponse.md)**
+
+### Errors
+
+| Error Type                          | Status Code                         | Content Type                        |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| Moov.Sdk.Models.Errors.APIException | 4XX, 5XX                            | \*/\*                               |
+
+## ListRTAMessages
+
+List the account's real-time authorization (RTA) messages, oldest first, with their delivery status.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.read` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="listRTAMessages" method="get" path="/issuing/real-time-authorization/{accountID}/messages" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+using Moov.Sdk.Models.Requests;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+ListRTAMessagesRequest req = new ListRTAMessagesRequest() {
+    AccountID = "<id>",
+    Count = 20,
+};
+
+var res = await sdk.IssuingTransactions.ListRTAMessagesAsync(req);
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                                 | Type                                                                      | Required                                                                  | Description                                                               |
+| ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| `request`                                                                 | [ListRTAMessagesRequest](../../Models/Requests/ListRTAMessagesRequest.md) | :heavy_check_mark:                                                        | The request object to use for the request.                                |
+
+### Response
+
+**[ListRTAMessagesResponse](../../Models/Requests/ListRTAMessagesResponse.md)**
+
+### Errors
+
+| Error Type                                  | Status Code                                 | Content Type                                |
+| ------------------------------------------- | ------------------------------------------- | ------------------------------------------- |
+| Moov.Sdk.Models.Errors.GenericError         | 400                                         | application/json                            |
+| Moov.Sdk.Models.Errors.ListRTAMessagesError | 422                                         | application/json                            |
+| Moov.Sdk.Models.Errors.APIException         | 4XX, 5XX                                    | \*/\*                                       |
+
+## GetRTAMessage
+
+Retrieve a real-time authorization (RTA) message with its delivery status.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.read` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="getRTAMessage" method="get" path="/issuing/real-time-authorization/{accountID}/messages/{messageID}" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.GetRTAMessageAsync(
+    accountID: "<id>",
+    messageID: "<id>"
+);
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+| `MessageID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The ID of the message.                                                 |
+
+### Response
+
+**[GetRTAMessageResponse](../../Models/Requests/GetRTAMessageResponse.md)**
+
+### Errors
+
+| Error Type                          | Status Code                         | Content Type                        |
+| ----------------------------------- | ----------------------------------- | ----------------------------------- |
+| Moov.Sdk.Models.Errors.APIException | 4XX, 5XX                            | \*/\*                               |
+
+## ReplayRTAMessages
+
+Replay real-time authorization (RTA) messages. Moov delivers them to the endpoint again with the same `messageID`.
+
+Moov may deliver a replayed message more than once, so use the `messageID` to ignore duplicates.
+
+Requires an existing configuration with `notificationsEnabled` set to `true`.
+
+To access this endpoint using an [access token](https://docs.moov.io/api/authentication/access-tokens/),
+specify the `/accounts/{accountID}/issued-cards.write` scope.
+
+### Example Usage
+
+<!-- UsageSnippet language="csharp" operationID="replayRTAMessages" method="post" path="/issuing/real-time-authorization/{accountID}/replays" -->
+```csharp
+using Moov.Sdk;
+using Moov.Sdk.Models.Components;
+
+var sdk = new MoovClient(security: new Security() {
+    Username = "",
+    Password = "",
+});
+
+var res = await sdk.IssuingTransactions.ReplayRTAMessagesAsync(
+    accountID: "<id>",
+    body: new RTAReplay() {}
+);
+
+// handle response
+```
+
+### Parameters
+
+| Parameter                                                              | Type                                                                   | Required                                                               | Description                                                            |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| `AccountID`                                                            | *string*                                                               | :heavy_check_mark:                                                     | The Moov account that receives real-time authorization (RTA) messages. |
+| `Body`                                                                 | [RTAReplay](../../Models/Components/RTAReplay.md)                      | :heavy_check_mark:                                                     | N/A                                                                    |
+
+### Response
+
+**[ReplayRTAMessagesResponse](../../Models/Requests/ReplayRTAMessagesResponse.md)**
+
+### Errors
+
+| Error Type                            | Status Code                           | Content Type                          |
+| ------------------------------------- | ------------------------------------- | ------------------------------------- |
+| Moov.Sdk.Models.Errors.GenericError   | 400, 409                              | application/json                      |
+| Moov.Sdk.Models.Errors.RTAReplayError | 422                                   | application/json                      |
 | Moov.Sdk.Models.Errors.APIException   | 4XX, 5XX                              | \*/\*                                 |
 
 ## CreateRTASigningSecret
@@ -548,12 +750,12 @@ var res = await sdk.IssuingTransactions.ListAuthorizationEventsAsync(
 
 ### Parameters
 
-| Parameter                                                   | Type                                                        | Required                                                    | Description                                                 | Example                                                     |
-| ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| `AccountID`                                                 | *string*                                                    | :heavy_check_mark:                                          | The Moov business account for which cards have been issued. |                                                             |
-| `AuthorizationID`                                           | *string*                                                    | :heavy_check_mark:                                          | N/A                                                         |                                                             |
-| `Skip`                                                      | *long*                                                      | :heavy_minus_sign:                                          | N/A                                                         | 60                                                          |
-| `Count`                                                     | *long*                                                      | :heavy_minus_sign:                                          | Page size. When omitted, the server defaults to `200`.      | 20                                                          |
+| Parameter                                                                                                   | Type                                                                                                        | Required                                                                                                    | Description                                                                                                 | Example                                                                                                     |
+| ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
+| `AccountID`                                                                                                 | *string*                                                                                                    | :heavy_check_mark:                                                                                          | The Moov business account for which cards have been issued.                                                 |                                                                                                             |
+| `AuthorizationID`                                                                                           | *string*                                                                                                    | :heavy_check_mark:                                                                                          | N/A                                                                                                         |                                                                                                             |
+| `Skip`                                                                                                      | *long*                                                                                                      | :heavy_minus_sign:                                                                                          | The number of entries to skip when paginating a large result set. When omitted, the server defaults to `0`. | 60                                                                                                          |
+| `Count`                                                                                                     | *long*                                                                                                      | :heavy_minus_sign:                                                                                          | Maximum number of results to return per page. When omitted, the server defaults to `200`.                   | 20                                                                                                          |
 
 ### Response
 

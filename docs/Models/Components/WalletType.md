@@ -21,3 +21,4 @@ var value = WalletType.Default;
 | `Default`     | default       |
 | `General`     | general       |
 | `CardIssuing` | card-issuing  |
+| `Fee`         | fee           |

@@ -13,6 +13,9 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
 
+    /// <summary>
+    /// Note - Sole proprietors need to be onboarded as business accounts.
+    /// </summary>
     public class CreateBusinessProfile
     {
         /// <summary>
@@ -33,6 +36,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("businessType")]
         public BusinessType? BusinessType { get; set; }
 
+        /// <summary>
+        /// Business address - cannot be a PO box, commercial mailing receiving agency, or registered agent.
+        /// </summary>
         [JsonProperty("address")]
         public Address? Address { get; set; }
 
@@ -45,6 +51,9 @@ namespace Moov.Sdk.Models.Components
         [JsonProperty("website")]
         public string? Website { get; set; }
 
+        /// <summary>
+        /// A short description of the business.
+        /// </summary>
         [JsonProperty("description")]
         public string? Description { get; set; }
 

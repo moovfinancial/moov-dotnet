@@ -12,6 +12,7 @@ namespace Moov.Sdk.Models.Components
     using Moov.Sdk.Models.Components;
     using Moov.Sdk.Utils;
     using Newtonsoft.Json;
+    using System.Collections.Generic;
 
     /// <summary>
     /// Describes a create terminal application request.
@@ -37,7 +38,11 @@ namespace Moov.Sdk.Models.Components
         public string? PackageName { get; set; }
 
         /// <summary>
-        /// The SHA-256 digest of the signing key for the application. Required if platform is `android`.
+        /// The SHA-256 fingerprint of the Play app signing key certificate. Register every SHA-256 fingerprint that Play Console lists for the Play app signing key. Do not register the upload key fingerprint, SHA-1 fingerprints, or fingerprints from local or debug keys (for example, those shown by `keytool -list`, `./gradlew signingReport`, or a debug keystore).<br/>
+        /// <br/>
+        /// Before v2027.01, this field is required for Android. From v2027.01 onward, Android requests must include at least one of `sha256Digest` and `sha256Digests`. If you send only `sha256Digest`, Moov stores that digest. If you send only `sha256Digests`, Moov stores all entries and uses the first as the original digest. If you send both, Moov stores `sha256Digest` first, then the list. Each fingerprint counts once.<br/>
+        /// <br/>
+        /// This field continues to work. In v2027.01 and later, use `sha256Digests`.
         /// </summary>
         [JsonProperty("sha256Digest")]
         public string? Sha256Digest { get; set; }
@@ -47,5 +52,15 @@ namespace Moov.Sdk.Models.Components
         /// </summary>
         [JsonProperty("versionCode")]
         public string? VersionCode { get; set; }
+
+        /// <summary>
+        /// SHA-256 fingerprints of the Play app signing key certificates. For Android, send at least one of `sha256Digest` and `sha256Digests`. New integrations should use `sha256Digests` and register every SHA-256 fingerprint Play Console lists for the app signing key.<br/>
+        /// <br/>
+        /// If you send only `sha256Digest`, Moov stores that digest. If you send only `sha256Digests`, Moov stores all entries and uses the first as the original digest. If you send both, Moov stores `sha256Digest` first, then the list. Each fingerprint counts once.<br/>
+        /// <br/>
+        /// Each entry must be 64 hex characters or 32 pairs of hex characters joined by single colons. Uppercase and lowercase are accepted. In test mode, the same formats apply, and the fingerprint need not match the build.
+        /// </summary>
+        [JsonProperty("sha256Digests")]
+        public List<string>? Sha256Digests { get; set; }
     }
 }
